@@ -12,7 +12,7 @@
       <link>https://www.trekgeeks.com</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:45:27 +0000</lastBuildDate>
     <itunes:author>Trek Geeks Podcast Network</itunes:author>
     <itunes:category text="TV &amp; Film"/>
     <itunes:image href="https://wesmith1017-lab.github.io/network-feed/artwork.jpg"/>
@@ -21,6 +21,21 @@
       <itunes:name>Trek Geeks Podcast Network</itunes:name>
       <itunes:email>podcast@trekgeeks.com</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Ep: 099 Cuteness Overload | Review of Star Trek: Lower Deck's "I have no bones yet I must flee"</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;&lt;a href="https://www.buzzsprout.com/2302178/fan_mail/new" target="_blank"&gt;Communications Open&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Mariner and Ransom team up to stop the adorable Moopsy and clear up a misunderstanding, while the other Lower Deckers navigate their promotions and face a new rival.&lt;br /&gt;&lt;br /&gt;Special Guest: Shereese from The Scifi Savage&lt;/p&gt;&lt;p&gt;NOTE: These episodes are from a live broadcast that you can view on my YouTube channel, @CrusherConvo. You can also find me on Instagram, Threads, BlueSky, and TikTok! I am not affiliated with Gates McFadden or her team. This is a fan-based podcast that admires and enjoys her work!&lt;br /&gt;&lt;br /&gt;Website: CrusherConvo.com&lt;br /&gt;TeePublic: teepublic.com/user/crusher-convo&lt;br /&gt;Patreon: patreon.com/CrusherConvo&lt;br /&gt;Buy me a Coffee: buymeacoffee.com/crusherconvo &lt;br /&gt;Trek Geeks Network: Trekgeeks.com&lt;br /&gt;Fansets: Fansets.com (Code: &amp;quot;TrekGeeks&amp;quot; for 10% off)&lt;br /&gt;Cherry Tree: MyCherryTree.com (Code: &amp;quot;CrusherConvo5&amp;quot; for 5% off)&lt;/p&gt;&lt;p&gt;&lt;a href="https://buymeacoffee.com/crusherconvo" rel="payment"&gt;Support the show&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">Buzzsprout-20228341</guid>
+      <enclosure url="https://www.buzzsprout.com/2302178/episodes/20228341-ep-099-cuteness-overload-review-of-star-trek-lower-deck-s-i-have-no-bones-yet-i-must-flee.mp3" length="40589105" type="audio/mpeg"/>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 +0000</pubDate>
+      <itunes:author>Crusher Convo Podcast</itunes:author>
+      <itunes:image href="https://storage.buzzsprout.com/1xcvgionx5z3o4n96fqgsqablvg8?.jpg"/>
+      <itunes:duration>3378</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:season>4</itunes:season>
+      <itunes:episode>46</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Thankfulness</title>
       <link>https://podcasters.spotify.com/pod/show/brian17/episodes/Thankfulness-e3t1pi3</link>
@@ -1657,21 +1672,6 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:explicit>no</itunes:explicit>
       <itunes:season>6</itunes:season>
       <itunes:episode>12</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Ep: 086 Back on the Bridge | Review of Star Trek: Picard's "The Last Generation"</title>
-      <link>https://www.trekgeeks.com</link>
-      <description>&lt;p&gt;&lt;a href="https://www.buzzsprout.com/2302178/fan_mail/new" target="_blank"&gt;Communications Open&lt;/a&gt;&lt;/p&gt;&lt;p&gt;As the Enterprise-D and her former crew face a formidable enemy, the crew must make impossible choices to save the universe.&lt;br /&gt;&lt;br /&gt;Special Guest: Jason from 60,000 Light Years Podcast&lt;/p&gt;&lt;p&gt;NOTE: These episodes are from a live broadcast that you can view on my YouTube channel, @CrusherConvo. You can also find me on Instagram, Threads, BlueSky, and TikTok! I am not affiliated with Gates McFadden or her team. This is a fanbase podcast that admires and enjoys her work! &lt;br /&gt;&lt;br /&gt;Website: crusherconvo.com&lt;br /&gt;TeePublic: teepublic.com/user/crusher-convo&lt;br /&gt;Patreon: patreon.com/CrusherConvo&lt;br /&gt;Buy me a Coffee: buymeacoffee.com/crusherconvo&lt;/p&gt;&lt;p&gt;&lt;a href="https://buymeacoffee.com/crusherconvo" rel="payment"&gt;Support the show&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">Buzzsprout-19346172</guid>
-      <enclosure url="https://www.buzzsprout.com/2302178/episodes/19346172-ep-086-back-on-the-bridge-review-of-star-trek-picard-s-the-last-generation.mp3" length="41261961" type="audio/mpeg"/>
-      <pubDate>Mon, 15 Jun 2026 01:00:00 +0000</pubDate>
-      <itunes:author>Crusher Convo Podcast</itunes:author>
-      <itunes:image href="https://storage.buzzsprout.com/gylkeuw18xatjqppqbd3v9u03b3r?.jpg"/>
-      <itunes:duration>3435</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:season>4</itunes:season>
-      <itunes:episode>20</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
