@@ -12,7 +12,7 @@
       <link>https://www.trekgeeks.com</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:48:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:01:36 +0000</lastBuildDate>
     <itunes:author>Trek Geeks Podcast Network</itunes:author>
     <itunes:category text="TV &amp; Film"/>
     <itunes:image href="https://wesmith1017-lab.github.io/network-feed/artwork.jpg"/>
@@ -21,6 +21,21 @@
       <itunes:name>Trek Geeks Podcast Network</itunes:name>
       <itunes:email>podcast@trekgeeks.com</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Minority Report</title>
+      <link>https://podcasters.spotify.com/pod/show/bigscifipodcast/episodes/Minority-Report-e3tp7g4</link>
+      <description>&lt;p&gt;&lt;strong&gt;The 2002 Sci-Fi Thriller&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;This week on The BIG Sci-Fi Podcast, we're diving into Steven Spielberg's Minority Report, the groundbreaking sci-fi thriller that asked some big questions long before AI, predictive algorithms, and mass surveillance became part of everyday life.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Of course, we also had an absolute blast revisiting this action-packed Philip K. Dick classic and sharing some of our favorite moments from the film!&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;This podcast is a proud part of the Trek Geeks Podcast Network.&lt;/p&gt;&lt;p&gt;Listen to all of the fantastic podcasts at www.trekgeeks.com&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Follow us on Facebook and Instagram!&lt;/p&gt;</description>
+      <guid isPermaLink="false">bcd5289e-3e74-4ee8-8b11-00638114cd17</guid>
+      <enclosure url="https://anchor.fm/s/e3caae34/podcast/play/130898884/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F0cd64944-7e4a-4469-cf57-0cd8f9686b14.mp3" length="92249755" type="audio/mpeg"/>
+      <pubDate>Tue, 08 Dec 2026 00:33:18 +0000</pubDate>
+      <itunes:author>The BIG Sci-Fi Podcast</itunes:author>
+      <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/38117109/38117109-1796689960283-7edd1bab50ed68.jpg"/>
+      <itunes:duration>00:54:36</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:season>11</itunes:season>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Ep: 099 Cuteness Overload | Review of Star Trek: Lower Deck's "I have no bones yet I must flee"</title>
       <link>https://www.trekgeeks.com</link>
@@ -1657,21 +1672,6 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:explicit>no</itunes:explicit>
       <itunes:season>4</itunes:season>
       <itunes:episode>21</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Dominique Tipper: Naomi Nagata, The Expanse, and Life After the Rocinante</title>
-      <link>https://syfysistas.libsyn.com/dominique-tipper-naomi-nagata-the-expanse-and-life-after-the-rocinante</link>
-      <description>&lt;p&gt;Beltalowda!&lt;/p&gt; &lt;p&gt;"After years of hoping for this conversation…" Dominique Tipper joins the SyFy Sistas.&lt;/p&gt; &lt;p&gt;Dominique sits down with Tamia, Fran, and Yvette for a joyful conversation about her journey as an artist, her unforgettable portrayal of Naomi Nagata on The Expanse, and the projects that have followed. We talk about Monarch: Legacy of Monsters, Testament: The Story of Moses, stage work, storytelling, fandom, and what it means when a character continues to resonate long after a series ends. Along the way, we revisit the legacy of The Expanse, the passion of the Screaming Firehawks, and the impact Naomi Nagata continues to have on science fiction fans around the world. Most importantly, Tamia finally got to have the conversation she and Subrina had been waiting years to have.&lt;/p&gt; &lt;p&gt;🎧Subscribe and don't miss a single episode of Season 6! ______________________________________________ __________________ Associate Producers: Sailor Marj, Karen Dramera &amp; Stephanie Baker Logo: Dena Massenburg Music: "Poppin off the Rip" by RAGE (YouTube Audio Library) The SyFy Sistas Podcast — named 2025 Best All-Around Star Trek Podcast by TrekMovie&lt;/p&gt; &lt;p&gt;Support us on Patreon: &lt;a href="http://patreon.com/syfysistas"&gt;patreon.com/syfysistas&lt;/a&gt; Subscribe, Like, Share: &lt;a href="http://linktr.ee/syfysistas"&gt;linktr.ee/syfysistas&lt;/a&gt; Find us on The Trek Geeks Podcasts Network: &lt;a href="http://trekgeeks.com"&gt;trekgeeks.com&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">8e88dbf6-1426-4c67-9293-0ebb160cd916</guid>
-      <enclosure url="https://traffic.libsyn.com/secure/syfysistas/sfs612.mp3?dest-id=2634533" length="90171700" type="audio/mpeg"/>
-      <pubDate>Fri, 19 Jun 2026 07:00:00 +0000</pubDate>
-      <itunes:author>SyFy Sistas</itunes:author>
-      <itunes:image href="https://static.libsyn.com/p/assets/5/7/2/c/572cda2558c85e8d16c3140a3186d450/sfs612-20260618-3qckj48r59.jpg"/>
-      <itunes:duration>01:02:27</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:season>6</itunes:season>
-      <itunes:episode>12</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
