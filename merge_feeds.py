@@ -28,6 +28,7 @@ FEEDS = [
     "https://anchor.fm/s/10dd8986c/podcast/rss",      # The Brian Donahue Podcast
     "https://secretfriendsunite.com/code-47-star-trek-talk?format=rss",  # Code 47
     "https://rss.buzzsprout.com/2302178.rss",         # Crusher Convo
+    "https://api.riverside.com/hosting/fWwY4hHI.rss",  # Hailing Frequencies Open
     # ↑ Add new show URLs above this line
 ]
 
@@ -42,7 +43,7 @@ NETWORK_DESCRIPTION = (
     "From deep dives into Star Trek episodes and characters to conversations about sci-fi "
     "across film, television, and books, the network offers a variety of shows with unique "
     "voices and perspectives. Our lineup includes Trek Geeks, SyFy Sistas, The BIG Sci-Fi "
-    "Podcast, Space Crime Continuum, and Planet Zero — each bringing its own style, insight, "
+    "Podcast, Space Crime Continuum, Planet Zero, and Hailing Frequencies Open — each bringing its own style, insight, "
     "and passion for storytelling, fandom, and community. Whether you're a lifelong Star Trek "
     "fan, a sci-fi enthusiast, or someone who just loves great conversations about the stories "
     "that inspire us, the Trek Geeks Podcast Network has something for you."
