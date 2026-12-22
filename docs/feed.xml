@@ -12,7 +12,7 @@
       <link>https://www.trekgeeks.com</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:05:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:53:26 +0000</lastBuildDate>
     <itunes:author>Trek Geeks Podcast Network</itunes:author>
     <itunes:category text="TV &amp; Film"/>
     <itunes:image href="https://wesmith1017-lab.github.io/network-feed/artwork.jpg"/>
@@ -21,6 +21,21 @@
       <itunes:name>Trek Geeks Podcast Network</itunes:name>
       <itunes:email>podcast@trekgeeks.com</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Trekstorian Michael Dismuke</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;This week on &lt;b&gt;&lt;strong&gt;Hailing Frequencies Open&lt;/strong&gt;&lt;/b&gt;, we're joined by the Trekstorian himself, &lt;b&gt;&lt;strong&gt;Michael Dismuke!&lt;/strong&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;We dive into Michael's book, &lt;i&gt;&lt;em&gt;Star Trek Timelines&lt;/em&gt;&lt;/i&gt;, explore the fascinating world of tabletop role-playing games, talk about the enduring appeal of RPGs in the Star Trek universe, and wander down a few other Trek-related rabbit holes along the way.&lt;/p&gt;&lt;p&gt;Whether you're a longtime RPG enthusiast, a Star Trek history buff, or just someone who loves exploring every corner of the Final Frontier, there's something in this conversation for you!&lt;/p&gt;&lt;p&gt;So grab your character sheet, roll for initiative, and join us as we boldly go where plenty of dice have gone before!&lt;/p&gt;&lt;p&gt;Guest Info: &lt;a href="https://michaeldismuke.com/" rel="noopener noreferrer nofollow"&gt;https://michaeldismuke.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🖖 Engage!&lt;/p&gt;&lt;ul&gt;&lt;li&gt;🚀 &lt;b&gt;&lt;strong&gt;Join the HFO Community!&lt;/strong&gt;&lt;/b&gt;&lt;/li&gt;&lt;li&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://patreon.com/hailingfrequenciesopen" rel="noopener noreferrer nofollow"&gt;hailingfrequenciesopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;💬 Be part of the conversation on Discord!&lt;/li&gt;&lt;li&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment. It helps more Trek fans discover the show!&lt;/li&gt;&lt;li&gt;🖖 Live Long and Prosper.&lt;/li&gt;&lt;/ul&gt;</description>
+      <guid isPermaLink="false">e3a8bad6-af8d-4334-bce7-784c2e539773</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/4039883c3f2dfecb7ed7b4490036485256fb94a8b18ce7bffb0a96f6588c8ffb/eyJlcGlzb2RlSWQiOiJlM2E4YmFkNi1hZjhkLTQzMzQtYmNlNy03ODRjMmU1Mzk3NzMiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIyN2U4MTIzOTQ1ZjljMGM5NjI0MDBjL21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTEyLTIwX18xNC0zNy02Lm1wMyJ9.mp3" length="153390332" type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/e3a8bad6-af8d-4334-bce7-784c2e539773/images/c4c3eac7-30df-401d-8e23-90d4a859111d.png"/>
+      <itunes:duration>01:19:53</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>164</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>E186: Shran Says “Beat It”</title>
       <link>https://secretfriendsunite.com/code-47-star-trek-talk/c47e186</link>
@@ -1629,19 +1644,6 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:explicit>no</itunes:explicit>
       <itunes:season>6</itunes:season>
       <itunes:episode>15</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Strange New Worlds: The Griffin Incident</title>
-      <link>https://podcasters.spotify.com/pod/show/trek-geeks5/episodes/Strange-New-Worlds-The-Griffin-Incident-e3moatp</link>
-      <description>&lt;p&gt;&lt;strong&gt;USS Spooky &lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Episode two of STAR TREK STRANGE NEW WORLDS explores scifi horror this week, and Captain Craig McKenzie is joined by co-Captain Mike Slamer to discuss the spookiness of it all! T'Pring returns, and La'An comes face to face with her own reckoning. A well crafted episode that touches on Kirk's legacy, and showcases some gruesome special FX. &lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;HOSTED BY&lt;/p&gt;&lt;p&gt;Craig McKenzie and Mike Slamer&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;SUPPORT&lt;/p&gt;&lt;p&gt;⁠⁠⁠⁠https://www.buymeacoffee.com/wearestarfleet⁠⁠⁠&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Produced by Mike Slamer&lt;/p&gt;&lt;p&gt;Original Music by Anthony Fuscaldo&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Follow the show and join in the conversation on Bluesky at ⁠⁠⁠⁠StarfleetPod.bsky.social⁠⁠⁠⁠ and Instagram ⁠⁠⁠⁠@StarfleetPod⁠⁠⁠⁠.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;All our links: ⁠⁠⁠www.wearestarfleetpod.com⁠⁠⁠&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Part of the TREK GEEKS Network of Podcasts! www.trekgeeks.com&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">809130cd-3458-4a6e-90ae-e337df296621</guid>
-      <enclosure url="https://anchor.fm/s/113d7f58c/podcast/play/123529593/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-30%2F344c4ebf-fd21-48f5-cd52-5a5347545910.m4a" length="57782852" type="audio/x-m4a"/>
-      <pubDate>Thu, 30 Jul 2026 13:01:00 +0000</pubDate>
-      <itunes:author>We Are Starfleet: A Star Trek Podcast</itunes:author>
-      <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46178875/46178875-1785414235402-f9dd527bfa43d.jpg"/>
-      <itunes:duration>00:59:32</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
