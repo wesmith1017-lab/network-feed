@@ -3,7 +3,7 @@
   <channel>
     <title>Trek Geeks Podcast Network</title>
     <link>https://www.trekgeeks.com</link>
-    <description>Trek Geeks Podcast Network is home to a collection of fan-driven podcasts celebrating Star Trek, science fiction, and the fandoms that bring us together. From deep dives into Star Trek episodes and characters to conversations about sci-fi across film, television, and books, the network offers a variety of shows with unique voices and perspectives. Our lineup includes Trek Geeks, SyFy Sistas, The BIG Sci-Fi Podcast, Space Crime Continuum, and Planet Zero — each bringing its own style, insight, and passion for storytelling, fandom, and community. Whether you're a lifelong Star Trek fan, a sci-fi enthusiast, or someone who just loves great conversations about the stories that inspire us, the Trek Geeks Podcast Network has something for you.</description>
+    <description>Trek Geeks Podcast Network is home to a collection of fan-driven podcasts celebrating Star Trek, science fiction, and the fandoms that bring us together. From deep dives into Star Trek episodes and characters to conversations about sci-fi across film, television, and books, the network offers a variety of shows with unique voices and perspectives. Our lineup includes Trek Geeks, SyFy Sistas, The BIG Sci-Fi Podcast, Space Crime Continuum, Planet Zero, and Hailing Frequencies Open — each bringing its own style, insight, and passion for storytelling, fandom, and community. Whether you're a lifelong Star Trek fan, a sci-fi enthusiast, or someone who just loves great conversations about the stories that inspire us, the Trek Geeks Podcast Network has something for you.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <image>
@@ -12,7 +12,7 @@
       <link>https://www.trekgeeks.com</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:29:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:04:42 +0000</lastBuildDate>
     <itunes:author>Trek Geeks Podcast Network</itunes:author>
     <itunes:category text="TV &amp; Film"/>
     <itunes:image href="https://wesmith1017-lab.github.io/network-feed/artwork.jpg"/>
@@ -21,6 +21,51 @@
       <itunes:name>Trek Geeks Podcast Network</itunes:name>
       <itunes:email>podcast@trekgeeks.com</itunes:email>
     </itunes:owner>
+    <item>
+      <title>E186: Shran Says “Beat It”</title>
+      <link>https://secretfriendsunite.com/code-47-star-trek-talk/c47e186</link>
+      <description>RANDOM ‘SODE lands us in the bittersweet 4th Season of ENTERPRISE with “United,” then “Top Fives” of Captains/First Officers continues with CHAKOTAY!
+
+Use the discount code TREKGEEKS for 10% of your entire order at FanSets.com. Spend more than $30 and automatically get free shipping in the U.S.!!!
+
+Drop us a line at secretfriendsunite@gmail.com and let us know what you’re enjoying in the ‘world of nerd’ and we might feature your comments on the show! 
+
+Find us online at secretfriendsunite.com for ALL of our episodes, additional content and bios of our SFU Network stars!
+
+Hear Peter on STARSHIP EXCELSIOR at https://starshipexcelsior.com/episodes/#s6
+
+Subscribe to our podcasts on Apple and Spotify
+
+Hit us up on Threads, Instagram &amp; BlueSky: @Secret.Friends.Unite, @Secretfriendsunite, @TheCeeThree
+
+Check out our LinkTree for all the ways to reach us
+
+Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</description>
+      <guid isPermaLink="false">5f2b5a9c8862a31a00703f95:604bcfa0bd08ec607cdda657:6b280aad7cf457236fdf714d</guid>
+      <enclosure url="https://pdcn.co/e/static1.squarespace.com/static/5f2b5a9c8862a31a00703f95/t/6b280ad37cf457236fdf73c8/1797786354079/186.mp3" length="64183132" type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 23:00:45 +0000</pubDate>
+      <itunes:author>Code 47 - Star Trek Talk</itunes:author>
+      <itunes:image href="https://wesmith1017-lab.github.io/network-feed/artwork.jpg"/>
+      <itunes:duration>1:15:09</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>186</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Star Trek Timelines with Author Derek Tyler Attico</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;We're welcoming back a friend of the pod! This time, we're sitting down with &lt;b&gt;&lt;strong&gt;Derek Tyler Attico&lt;/strong&gt;&lt;/b&gt;, co-author of the brand-new DK book, &lt;i&gt;&lt;em&gt;Star Trek Timelines&lt;/em&gt;&lt;/i&gt;!&lt;/p&gt;&lt;p&gt;From the people and places that have shaped the Star Trek universe to the events, technology, and history that connect generations of Trek, this book is a deep dive into the rich tapestry of the final frontier. We chat with Derek about bringing this ambitious volume to life, the stories behind its creation, and what it takes to capture more than 60 years of Star Trek history between two covers.&lt;/p&gt;&lt;p&gt;📚 &lt;b&gt;&lt;strong&gt;Get your copy of Star Trek Timelines!&lt;/strong&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Support independent booksellers and grab your copy here:&lt;br /&gt;&lt;a href="https://www.pilsencommunitybooks.com/browse/filter/t/Star%20Trek%20Timelines/k/keyword" rel="noopener noreferrer nofollow"&gt;https://www.pilsencommunitybooks.com/browse/filter/t/Star%20Trek%20Timelines/k/keyword&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;br /&gt;🚀 &lt;b&gt;&lt;strong&gt;Join the HFO Community!&lt;/strong&gt;&lt;/b&gt;&lt;br /&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IYWlSN1BYaHI4Z3lkSThrTFdfYUliQ3xBSTVJdTV0WlYxbU9BdVBXZFZnUFdhbEFpTlJHaDVLb21FdmVpWmZiLTJES1hpMkk4cTdVS1I2dXFjVGJfa04wNjlMbGpJVm9pX2ZTelJXVWJodGNvNGhGVkdpdkpLRVNoZm53&amp;amp;q=https%3A%2F%2Fwww.patreon.com%2Fhailingfrequenciesopen&amp;amp;v=GOzlizyZFWo" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.youtube.com/redirect?even...&lt;/a&gt; (&lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IYXBhNHNJX0tmZndPUlNBZ0hEa1VyTnxBQnJ0NjlsdHhRZXQ1LWhDNHo1Z2R4NHVHcVZVYXlvTmpldGI3ODRGc2hPamp3d0t3Y0RaVFhOaE8tMjJvSFBvZE5IcDg2eDVfMXlyR2xGWU5jdkhUTy11MUhGM29CUk10bXlr&amp;amp;q=https%3A%2F%2Fwww.gstatic.com%2Fyoutube%2Fimg%2Fwatch%2Fsocial_media%2Fpatreon_1x_v2.png&amp;amp;v=zKFAwJtQP54" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.gstatic.com/youtube/img/w...&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;💬 Be part of the conversation on Discord: &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IWmxsOWN2akpZSHRsYmlqbVBzeVN2Y3xBSTVJdTV1VWFOOE1Kcmp1MlZfdzJxZVBHaUZmUktqemJrcHVkWl9TZGJ3NWJibzl6aURnR244dlNQSWpjQjNVVkpCQmVPMHFuMHZjTGRYalozdS1VZjk4QUhwVDA1ZzFnVE84&amp;amp;q=https%3A%2F%2Fdiscord.com%2Finvite%2FBqWVXXXdW6&amp;amp;v=GOzlizyZFWo" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.youtube.com/redirect?even...&lt;/a&gt; (&lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IYWNpaGNyV2FfcG9raU95RTlDTGRuRXxBQnJ0NjltUndPb3ZMOWdxTENHNkZMdV9ZR3hwME9SOFNrbnRkRDgtZkxsemU0X0wzYmY2Z0hsSGVoSVFRc1pTSlNUcFc2MWlTaTlnYzgyQ3VmZ0xGd29JMU4zd2tHX2V5VTV3&amp;amp;q=https%3A%2F%2Fwww.gstatic.com%2Fyoutube%2Fimg%2Fwatch%2Fsocial_media%2Fdiscord_1x.png&amp;amp;v=zKFAwJtQP54" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.gstatic.com/youtube/img/w...&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;☕ Buy us a coffee: &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IWmZXNUVIRVpSWU5Qa1kwdVB2eU1XdHxBQnJ0Njlua2xvamowQU5fNEo0U3pEVFdBUzZ5aUYzUHY2NV9TS0ttSll5SHd3NVg2MVI3M0VTVEk2bDIxbk5SN3V0NjBlS0VVMWcxcHFEYzJ3dl9BSUl1c0l4V0R1RzJpVGR1&amp;amp;q=https%3A%2F%2Fko-fi.com%2Fhailingfreqopen&amp;amp;v=zKFAwJtQP54" rel="noopener noreferrer nofollow" target="_blank"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;📱 Follow HFO: &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IYUk3T0NIZHRDeFRvZlNVbExQM2x2ZnxBQnJ0NjluYXJ4bER6SnB4cTRyWENnUU9vMXpFSjhvOFhLN0NnUzk1T0lHbUFyelVqclZ5UllucnlJcGcySUljaEwwdC1nYy15MXlKaE9DbjNlN2k0eHFBekVUajBOeWU5ZUFW&amp;amp;q=https%3A%2F%2Flinktr.ee%2Fhailingfreqopen&amp;amp;v=zKFAwJtQP54" rel="noopener noreferrer nofollow" target="_blank"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;🔮 Trek Deck Tarot by: &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IYnVIeHhkRzJpdlBFSWdReWlhQUg4QXxBQnJ0Njltb2doVnE0VzNzVDN2S2dMS0tsVHo2alZ5MWtCLTI1OFMyN3N4RXRVaUJ1bWE2Uzk3emEweU1xdUNOcnhUajlHT3BWZjlpV0U3bVVBTzltYjU2Xzl4LXJ5TVhDZV92&amp;amp;q=https%3A%2F%2Fdeosildesigns.com%2F&amp;amp;v=zKFAwJtQP54" rel="noopener noreferrer nofollow" target="_blank"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment. It helps more Trek fans discover the show!&lt;/li&gt;&lt;li&gt;🖖 Live Long and Prosper.&lt;/li&gt;&lt;/ul&gt;</description>
+      <guid isPermaLink="false">4f56d05d-16ec-4bf3-8b1e-7053ccaa0508</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/be4979038bfac72e36731a07b03edb271ba0d549eb79795fbb042fc34ee34feb/eyJlcGlzb2RlSWQiOiI0ZjU2ZDA1ZC0xNmVjLTRiZjMtOGIxZS03MDUzY2NhYTA1MDgiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIxZGY4ZjAwZmE0ZGQ1ODFiZjNmOTk2L21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTEyLTEzX18xLTQ2LTI0Lm1wMyJ9.mp3" length="192216232" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Dec 2026 10:30:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/4f56d05d-16ec-4bf3-8b1e-7053ccaa0508/images/01b56aa9-292a-468d-979f-f8f09e517f1c.png"/>
+      <itunes:duration>01:40:07</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>163</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Pacific Rim</title>
       <link>https://podcasters.spotify.com/pod/show/bigscifipodcast/episodes/Pacific-Rim-e3u8l49</link>
@@ -34,6 +79,21 @@
       <itunes:explicit>no</itunes:explicit>
       <itunes:season>11</itunes:season>
       <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>2026: Year In Hair</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;It’s a year in hair, Star Trek style! Mike, Damizzon, Lanita, and returning guest Anna Rozay—a drag performer and professional hair and wig artist—look back at standout styles from &lt;i&gt;&lt;em&gt;Strange New Worlds&lt;/em&gt;&lt;/i&gt; and &lt;i&gt;&lt;em&gt;Starfleet Academy&lt;/em&gt;&lt;/i&gt;. They celebrate the looks that tell a story, debate a few that missed the mark, and talk about the craft behind wigs, hairlines, and prosthetics. From Uhura’s iconic looks to Klingon hair, the Pelia puppet, and more, the conversation is full of sharp observations, affectionate critiques, and plenty of laughs. The video edition includes images the hosts discuss, so head over to YouTube to see the styles up close.&lt;/p&gt;&lt;p&gt;&lt;b&gt;&lt;strong&gt;Engage!&lt;/strong&gt;&lt;/b&gt; 🖖&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;🚀 &lt;b&gt;&lt;strong&gt;Join the HFO Community!&lt;/strong&gt;&lt;/b&gt;&lt;/li&gt;&lt;li&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IYWlSN1BYaHI4Z3lkSThrTFdfYUliQ3xBSTVJdTV0WlYxbU9BdVBXZFZnUFdhbEFpTlJHaDVLb21FdmVpWmZiLTJES1hpMkk4cTdVS1I2dXFjVGJfa04wNjlMbGpJVm9pX2ZTelJXVWJodGNvNGhGVkdpdkpLRVNoZm53&amp;amp;q=https%3A%2F%2Fwww.patreon.com%2Fhailingfrequenciesopen&amp;amp;v=GOzlizyZFWo" rel="noopener noreferrer nofollow"&gt;image / hailingfrequenciesopen&lt;/a&gt; (&lt;a href="https://www.gstatic.com/youtube/img/watch/social_media/patreon_1x_v2.png" rel="noopener noreferrer nofollow"&gt;image&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;💬 Be part of the conversation on Discord: &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IWmxsOWN2akpZSHRsYmlqbVBzeVN2Y3xBSTVJdTV1VWFOOE1Kcmp1MlZfdzJxZVBHaUZmUktqemJrcHVkWl9TZGJ3NWJibzl6aURnR244dlNQSWpjQjNVVkpCQmVPMHFuMHZjTGRYalozdS1VZjk4QUhwVDA1ZzFnVE84&amp;amp;q=https%3A%2F%2Fdiscord.com%2Finvite%2FBqWVXXXdW6&amp;amp;v=GOzlizyZFWo" rel="noopener noreferrer nofollow"&gt;image / discord&lt;/a&gt; (&lt;a href="https://www.gstatic.com/youtube/img/watch/social_media/discord_1x.png" rel="noopener noreferrer nofollow"&gt;image&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment. It helps more Trek fans discover the show!&lt;/li&gt;&lt;li&gt;🖖 Live Long and Prosper.&lt;/li&gt;&lt;/ul&gt;</description>
+      <guid isPermaLink="false">ab75779e-30a0-40b7-aef9-d1c44f316333</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/381390c3efab7f98baaa5e7cb9a2ad6291e5b1768c84cb3b4d58762bf19dd243/eyJlcGlzb2RlSWQiOiJhYjc1Nzc5ZS0zMGEwLTQwYjctYWVmOS1kMWM0NGYzMTYzMzMiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIwNGY4NDlmMzhlNGZhNDE0YjdmMzVmL21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTEyLTdfXzE4LTI2LTQ2Lm1wMyJ9.mp3" length="187247534" type="audio/mpeg"/>
+      <pubDate>Tue, 08 Dec 2026 10:30:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/ab75779e-30a0-40b7-aef9-d1c44f316333/images/9e6c0344-bc8f-4bae-b754-d72b7e4e0ef0.png"/>
+      <itunes:duration>01:37:31</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>162</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -79,6 +139,20 @@
       <itunes:explicit>no</itunes:explicit>
       <itunes:season>2</itunes:season>
       <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Trek to Philly 2026 Recap</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;Lanita and Damian are back to recount their weekend at Trek to Philly, sharing stories, highlights, memorable moments, and all the Trek goodness they experienced along the way. What were the biggest surprises? Who did they meet? What made the weekend one to remember?&lt;/p&gt;&lt;p&gt;And, of course, no convention recap would be complete without a little show-and-tell! Lanita and Damian reveal their convention purchases, prizes, and other goodies they brought home. Because apparently, resistance to Trek merchandise is futile!&lt;/p&gt;&lt;p&gt;So join us as we relive the weekend, celebrate the Trek community, and find out just how much damage two Trekkies can do to their wallets at a convention.&lt;/p&gt;&lt;p&gt;&lt;b&gt;&lt;strong&gt;Engage!&lt;/strong&gt;&lt;/b&gt; 🖖&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;🚀 &lt;b&gt;&lt;strong&gt;Join the HFO Community!&lt;/strong&gt;&lt;/b&gt;&lt;/li&gt;&lt;li&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IYWlSN1BYaHI4Z3lkSThrTFdfYUliQ3xBSTVJdTV0WlYxbU9BdVBXZFZnUFdhbEFpTlJHaDVLb21FdmVpWmZiLTJES1hpMkk4cTdVS1I2dXFjVGJfa04wNjlMbGpJVm9pX2ZTelJXVWJodGNvNGhGVkdpdkpLRVNoZm53&amp;amp;q=https%3A%2F%2Fwww.patreon.com%2Fhailingfrequenciesopen&amp;amp;v=GOzlizyZFWo" rel="noopener noreferrer nofollow"&gt;image / hailingfrequenciesopen&lt;/a&gt; (&lt;a href="https://www.gstatic.com/youtube/img/watch/social_media/patreon_1x_v2.png" rel="noopener noreferrer nofollow"&gt;image&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;💬 Be part of the conversation on Discord: &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IWmxsOWN2akpZSHRsYmlqbVBzeVN2Y3xBSTVJdTV1VWFOOE1Kcmp1MlZfdzJxZVBHaUZmUktqemJrcHVkWl9TZGJ3NWJibzl6aURnR244dlNQSWpjQjNVVkpCQmVPMHFuMHZjTGRYalozdS1VZjk4QUhwVDA1ZzFnVE84&amp;amp;q=https%3A%2F%2Fdiscord.com%2Finvite%2FBqWVXXXdW6&amp;amp;v=GOzlizyZFWo" rel="noopener noreferrer nofollow"&gt;image / discord&lt;/a&gt; (&lt;a href="https://www.gstatic.com/youtube/img/watch/social_media/discord_1x.png" rel="noopener noreferrer nofollow"&gt;image&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment. It helps more Trek fans discover the show!&lt;/li&gt;&lt;li&gt;🖖 Live Long and Prosper.&lt;/li&gt;&lt;/ul&gt;</description>
+      <guid isPermaLink="false">2e9af089-119e-46e2-8c46-e949c1e6df24</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/ca0c26db0cf39ce1745e9e6acbe72b557bcb0a40998dedbd0ba35a7d60af2614/eyJlcGlzb2RlSWQiOiIyZTlhZjA4OS0xMTllLTQ2ZTItOGM0Ni1lOTQ5YzFlNmRmMjQiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFmZDE1NjRkNzJiZjQ5YjRiY2IzOGZiL21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTExLTIyX18xNi0xNi02Lm1wMyJ9.mp3" length="149428915" type="audio/mpeg"/>
+      <pubDate>Tue, 24 Nov 2026 10:45:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/2e9af089-119e-46e2-8c46-e949c1e6df24/images/42beda6a-8131-4b34-b94f-e225d000a998.png"/>
+      <itunes:duration>01:17:50</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>161</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -174,6 +248,21 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Looking Back At Star Trek 2009</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt; &lt;b&gt;&lt;strong&gt;Beam us back to 2009!&lt;/strong&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Joining Mike, Damian, and Lanita is special guest Austin as we revisit J.J. Abrams' blockbuster reboot that brought Kirk, Spock, and the Enterprise back to the big screen. Does the movie still hold up? How does it feel watching it all these years later? And what will Lanita think of this alternate-timeline take on the Star Trek universe?&lt;/p&gt;&lt;p&gt;We're talking time travel, Romulan revenge, questionable science, spectacular space battles, and the beginning of a whole new timeline. Engage!&lt;/p&gt;&lt;p&gt;🖖 &lt;b&gt;&lt;strong&gt;Engage!&lt;/strong&gt;&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;🚀 &lt;b&gt;&lt;strong&gt;Join the HFO Community!&lt;/strong&gt;&lt;/b&gt;&lt;/li&gt;&lt;li&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IYWlSN1BYaHI4Z3lkSThrTFdfYUliQ3xBSTVJdTV0WlYxbU9BdVBXZFZnUFdhbEFpTlJHaDVLb21FdmVpWmZiLTJES1hpMkk4cTdVS1I2dXFjVGJfa04wNjlMbGpJVm9pX2ZTelJXVWJodGNvNGhGVkdpdkpLRVNoZm53&amp;amp;q=https%3A%2F%2Fwww.patreon.com%2Fhailingfrequenciesopen&amp;amp;v=GOzlizyZFWo" rel="noopener noreferrer nofollow"&gt;image / hailingfrequenciesopen&lt;/a&gt; (&lt;a href="https://www.gstatic.com/youtube/img/watch/social_media/patreon_1x_v2.png" rel="noopener noreferrer nofollow"&gt;image&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;💬 Be part of the conversation on Discord: &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IWmxsOWN2akpZSHRsYmlqbVBzeVN2Y3xBSTVJdTV1VWFOOE1Kcmp1MlZfdzJxZVBHaUZmUktqemJrcHVkWl9TZGJ3NWJibzl6aURnR244dlNQSWpjQjNVVkpCQmVPMHFuMHZjTGRYalozdS1VZjk4QUhwVDA1ZzFnVE84&amp;amp;q=https%3A%2F%2Fdiscord.com%2Finvite%2FBqWVXXXdW6&amp;amp;v=GOzlizyZFWo" rel="noopener noreferrer nofollow"&gt;image / discord&lt;/a&gt; (&lt;a href="https://www.gstatic.com/youtube/img/watch/social_media/discord_1x.png" rel="noopener noreferrer nofollow"&gt;image&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment. It helps more Trek fans discover the show!&lt;/li&gt;&lt;li&gt;🖖 Live Long and Prosper.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">44cec7ef-fc9a-4f3c-a76b-3bf89f7ba0c2</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/2b09cdc7ce8d095b3e756bab9f78e561fc5962bc3293f702d73ba58725bb74fb/eyJlcGlzb2RlSWQiOiI0NGNlYzdlZi1mYzlhLTRmM2MtYTc2Yi0zYmY4OWY3YmEwYzIiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFkODIwZDBiOGQxYjliYmQ0YzZmNzliL21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTExLTE2X18yMy01Mi0zOC5tcDMifQ==.mp3" length="275326580" type="audio/mpeg"/>
+      <pubDate>Tue, 17 Nov 2026 10:00:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/44cec7ef-fc9a-4f3c-a76b-3bf89f7ba0c2/images/77c749c7-913b-4812-a1af-855796dd5af4.png"/>
+      <itunes:duration>02:23:24</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>160</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>A. I. Artificial Intelligence</title>
       <link>https://podcasters.spotify.com/pod/show/bigscifipodcast/episodes/A--I--Artificial-Intelligence-e3sh6f9</link>
       <description>&lt;p&gt;&lt;strong&gt;The 2001 Film &lt;/strong&gt;&lt;/p&gt;&lt;p&gt;This week on The BIG Sci-Fi Podcast, we're diving into Steven Spielberg's A.I. Artificial Intelligence (2001), the ambitious and emotionally powerful sci-fi film born from a collaboration between Spielberg and Stanley Kubrick.&lt;/p&gt;&lt;p&gt;We explore the story of David, a childlike android programmed to love, and examine the film's enduring questions about consciousness, identity, family, and the future of artificial intelligence. More than two decades later, A.I. remains one of science fiction's most thought-provoking and heartbreaking cinematic journeys.&lt;/p&gt;&lt;p&gt;Join us as we discuss the film's themes, performances, visual storytelling, and why its message may be more relevant today than ever.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;This podcast is a proud part of the Trek Geeks Podcast Network&lt;/p&gt;</description>
@@ -199,6 +288,21 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46178875/46178875-1794275563883-f5c27a9e169b7.jpg"/>
       <itunes:duration>01:32:09</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Starfleet HR with The Sci-Fi Savage!</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;In today's episose we look at what must be a very difficult job on a Starship: The HR (Humanoid Resources) Manager. We're joined by &lt;b&gt;&lt;strong&gt;Shereese,  The Sci-Fi Savage&lt;/strong&gt;&lt;/b&gt; herself to explore this topic!&lt;/p&gt;&lt;p&gt;So grab your padd, brush up on Starfleet's personnel regulations, and remember: It's not called Human Resources anymore. We're all just trying to get along in the final frontier!&lt;/p&gt;&lt;p&gt;Our Guest: &lt;a href="https://thescifisavage.com" rel="noopener noreferrer nofollow"&gt;thescifisavage.com&lt;/a&gt; &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;🚀 &lt;b&gt;&lt;strong&gt;Join the HFO Community!&lt;/strong&gt;&lt;/b&gt;&lt;/li&gt;&lt;li&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IYWlSN1BYaHI4Z3lkSThrTFdfYUliQ3xBSTVJdTV0WlYxbU9BdVBXZFZnUFdhbEFpTlJHaDVLb21FdmVpWmZiLTJES1hpMkk4cTdVS1I2dXFjVGJfa04wNjlMbGpJVm9pX2ZTelJXVWJodGNvNGhGVkdpdkpLRVNoZm53&amp;amp;q=https%3A%2F%2Fwww.patreon.com%2Fhailingfrequenciesopen&amp;amp;v=GOzlizyZFWo" rel="noopener noreferrer nofollow"&gt;image / hailingfrequenciesopen&lt;/a&gt; (&lt;a href="https://www.gstatic.com/youtube/img/watch/social_media/patreon_1x_v2.png" rel="noopener noreferrer nofollow"&gt;image&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;💬 Be part of the conversation on Discord: &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IWmxsOWN2akpZSHRsYmlqbVBzeVN2Y3xBSTVJdTV1VWFOOE1Kcmp1MlZfdzJxZVBHaUZmUktqemJrcHVkWl9TZGJ3NWJibzl6aURnR244dlNQSWpjQjNVVkpCQmVPMHFuMHZjTGRYalozdS1VZjk4QUhwVDA1ZzFnVE84&amp;amp;q=https%3A%2F%2Fdiscord.com%2Finvite%2FBqWVXXXdW6&amp;amp;v=GOzlizyZFWo" rel="noopener noreferrer nofollow"&gt;image / discord&lt;/a&gt; (&lt;a href="https://www.gstatic.com/youtube/img/watch/social_media/discord_1x.png" rel="noopener noreferrer nofollow"&gt;image&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment. It helps more Trek fans discover the show!&lt;/li&gt;&lt;li&gt;🖖 Live Long and Prosper.&lt;/li&gt;&lt;/ul&gt;</description>
+      <guid isPermaLink="false">dd481567-2942-4269-bfc5-206e6cdf0500</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/e776f84bb382991166457b6722650fc0dcc440ed127145b88504c27d6843d12f/eyJlcGlzb2RlSWQiOiJkZDQ4MTU2Ny0yOTQyLTQyNjktYmZjNS0yMDZlNmNkZjA1MDAiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFkMmQ4NGJiNWJjZTJmMGY5ZmFmMjZlL21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTExLTdfXzAtNDgtMjkubXAzIn0=.mp3" length="248495272" type="audio/mpeg"/>
+      <pubDate>Tue, 10 Nov 2026 10:00:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/dd481567-2942-4269-bfc5-206e6cdf0500/images/2279df7a-dfeb-4161-8b5f-b26792b628e6.png"/>
+      <itunes:duration>02:09:25</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>159</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -279,6 +383,21 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Remembering Patrick Stewart</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;The final frontier feels a little emptier, and our hearts are a little heavier. In this special memorial episode of &lt;i&gt;&lt;em&gt;Hailing Frequencies Open&lt;/em&gt;&lt;/i&gt;, Mike, Damian, and Lanita come together to celebrate the extraordinary life, career, and legacy of Sir Patrick Stewart.&lt;/p&gt;&lt;p&gt;Joined by special guests Jodi, Anna, and Leigh Ellen, we share memories, reflect on the man behind the captain's chair, and talk about the impact Patrick Stewart had on us, on Star Trek, and on generations of fans who welcomed him into their living rooms for nearly 40 years.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;🖖 Engage!&lt;/li&gt;&lt;li&gt;🚀 &lt;b&gt;&lt;strong&gt;Join the HFO Community!&lt;/strong&gt;&lt;/b&gt;&lt;/li&gt;&lt;li&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IYVpmZHBDOHZMaUhnRVNRT291WlNwZ3xBSTVJdTV2T3JNXzJPcDhTZnJRZmJMY01vZ2tNamV0cjF6TkJON2pfcUlrTFotcmVGVFBOZDJrdXpmT25NbXhxRHlQYy1yeFRTM0dVd25qbnVfTDlITzlvVHNfbmRlWmdHUDlL&amp;amp;q=https%3A%2F%2Fwww.patreon.com%2Fhailingfrequenciesopen&amp;amp;v=GOzlizyZFWo" rel="noopener noreferrer nofollow"&gt;image / hailingfrequenciesopen&lt;/a&gt; (&lt;a href="https://www.gstatic.com/youtube/img/watch/social_media/patreon_1x_v2.png" rel="noopener noreferrer nofollow"&gt;image&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;💬 Be part of the conversation on Discord: &lt;a href="https://www.youtube.com/redirect?event=video_description&amp;amp;redir_token=QUlxb01IYTZiSUpqXzdtVUwtZkcxX3NuNHZIU3xBSTVJdTV2LWMwclhMaDAtT2R1RGQwdld5SGtzM042OXdZRHlRdjRIZWhxVElrcDlWY0JwWWhEM0NNYWxoZW5kelA1bTJDZDBZQm81NE96NmZWSDN1cG1mLTc1ZHdCalBIWjZi&amp;amp;q=https%3A%2F%2Fdiscord.com%2Finvite%2FBqWVXXXdW6&amp;amp;v=GOzlizyZFWo" rel="noopener noreferrer nofollow"&gt;image / discord&lt;/a&gt; (&lt;a href="https://www.gstatic.com/youtube/img/watch/social_media/discord_1x.png" rel="noopener noreferrer nofollow"&gt;image&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;/li&gt;&lt;li&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;/li&gt;&lt;li&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment. It helps more Trek fans discover the show!&lt;/li&gt;&lt;li&gt;🖖 Live Long and Prosper.&lt;/li&gt;&lt;/ul&gt;</description>
+      <guid isPermaLink="false">af19f990-4c37-4416-b6f3-d03c0ea86eef</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/2f363973a7a6361eb1a6b10ace556f9dc583f328fc281c14b7862218cd73d795/eyJlcGlzb2RlSWQiOiJhZjE5Zjk5MC00YzM3LTQ0MTYtYjZmMy1kMDNjMGVhODZlZWYiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFlOTQ1YWY4MGVkMTNkMzZhMGZjNjRhL21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTExLTNfXzIwLTUxLTI3Lm1wMyJ9.mp3" length="153427112" type="audio/mpeg"/>
+      <pubDate>Tue, 03 Nov 2026 20:51:26 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://wesmith1017-lab.github.io/network-feed/artwork.jpg"/>
+      <itunes:duration>01:19:55</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>158</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Remembering Walter Koenig &amp; Sir Patrick Stewart (Corrected File)</title>
       <link>https://trekgeeks.libsyn.com/remembering-walter-koenig-sir-patrick-stewart</link>
       <description>&lt;p&gt;It almost seems like it was a bad dream. Last week was legimately the worst week in Star Trek fandom with the passings of Walter Koenig--Ensign Pavel Chekov from the original Star Trek--and the legendary Sir Patrick Stewart--Captain Jean-Luc Picard from Star Trek: The Next Generation. Bill and Dan talk about the impact of both men on the franchise, discuss their importance in Star Trek, and remember some of their finest moments in this audio from the last Trek Geeks: Thursday Night Geeks.&lt;/p&gt; &lt;p&gt;========================== Walter Koenig 1936-2026 Sir Patrick Stewart 1940-2026&lt;/p&gt;</description>
@@ -305,6 +424,21 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:explicit>no</itunes:explicit>
       <itunes:season>4</itunes:season>
       <itunes:episode>43</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Laurie Ulster from Trekmovie.com</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;Today we welcome Laurie Ulster from TrekMovie.com, co-host of the &lt;i&gt;&lt;em&gt;All Access Star Trek&lt;/em&gt;&lt;/i&gt; podcast, and longtime chronicler of all things Trek! Laurie has spent years interviewing Star Trek stars and creatives, covering the latest franchise news, and helping fans dig deeper into the universe we love.&lt;/p&gt;&lt;p&gt;Join us as we geek out with Laurie about life in the Star Trek universe, what it’s like covering one of the biggest sci-fi franchises in the galaxy, and the stories behind the stories. Expect insider perspectives, plenty of Trekkie enthusiasm, and the usual HFO mix of irreverence, thoughtful conversation, and geeky nonsense!&lt;/p&gt;&lt;p&gt;🖖 Engage!&lt;/p&gt;&lt;p&gt;🚀 &lt;b&gt;&lt;strong&gt;Join the HFO Community!&lt;/strong&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.patreon.com/hailingfrequenciesopen" rel="noopener noreferrer nofollow"&gt;https://www.patreon.com/hailingfrequenciesopen&lt;/a&gt;&lt;/p&gt;&lt;p&gt;💬 Be part of the conversation on Discord: &lt;a href="https://discord.com/invite/BqWVXXXdW6" rel="noopener noreferrer nofollow"&gt;https://discord.com/invite/BqWVXXXdW6&lt;/a&gt;&lt;/p&gt;&lt;p&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;/p&gt;&lt;p&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment. It helps more Trek fans discover the show!&lt;/p&gt;&lt;p&gt;🖖 Live Long and Prosper.&lt;/p&gt;</description>
+      <guid isPermaLink="false">c3f975c6-b445-4070-a62b-c5931599755c</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/645d6ab8970f96d192b8f1bcffad4bb65a98b9211e92e9ae738efd07807b6f69/eyJlcGlzb2RlSWQiOiJjM2Y5NzVjNi1iNDQ1LTQwNzAtYTYyYi1jNTkzMTU5OTc1NWMiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFjZjg0ZTkxNjMyZjVmYjY4ZGUxNjNhL21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTEwLTI1X18yMy0zMy0yOC5tcDMifQ==.mp3" length="224951632" type="audio/mpeg"/>
+      <pubDate>Tue, 27 Oct 2026 09:00:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/c3f975c6-b445-4070-a62b-c5931599755c/images/575d4947-8551-46eb-9055-cb8588edd22b.png"/>
+      <itunes:duration>01:57:10</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+      <itunes:season>157</itunes:season>
+      <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -403,6 +537,19 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>What's Your PITCH for the Next Trek?</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;With no new Star Trek shows currently in production, it's time for the fans to take the conn! Damian is joined by &lt;b&gt;&lt;strong&gt;Zila Treks, Nzinga from Holodeck Heaux, and Derek Tyler Attico&lt;/strong&gt;&lt;/b&gt; to pitch the Star Trek series THEY want to see next! Meanwhile, Mike and Lanita, operating under their alter egos &lt;b&gt;&lt;strong&gt;Mitch and Granita&lt;/strong&gt;&lt;/b&gt;, sit back and listen as the pitches fly.&lt;/p&gt;&lt;p&gt;What corners of the galaxy should Trek explore next? Who deserves their own series? What stories are long overdue? And will any of these pitches convince Mitch and Granita that we've found the next great Star Trek show?&lt;/p&gt;&lt;p&gt;The future of Trek is wide open, and we've got IDEAS. So grab your PADD, fire up the holodeck, and prepare to boldly go where our imaginations take us!&lt;/p&gt;&lt;p&gt;&lt;b&gt;&lt;strong&gt;Which pitch would YOU greenlight?&lt;/strong&gt;&lt;/b&gt; Let us know in the comments!&lt;/p&gt;&lt;p&gt;🚀 Join the HFO Community!&lt;br /&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.patreon.com/hailingfrequenciesopen" rel="noopener noreferrer nofollow"&gt;https://www.patreon.com/hailingfrequenciesopen&lt;/a&gt;&lt;br /&gt;💬 Be part of the conversation on Discord: &lt;a href="https://discord.com/invite/BqWVXXXdW6" rel="noopener noreferrer nofollow"&gt;https://discord.com/invite/BqWVXXXdW6&lt;/a&gt;&lt;br /&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;br /&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;br /&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;br /&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment—it helps more Trek fans discover the show!&lt;br /&gt;🖖 Live Long and Prosper.&lt;/p&gt;</description>
+      <guid isPermaLink="false">4c46cbe0-1d2e-49f6-bc7f-b11832be8961</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/a7fa57c4a480b6f9d533a5c2ec60f343cea778000ccc5d4c954ee86dcb3efdc0/eyJlcGlzb2RlSWQiOiI0YzQ2Y2JlMC0xZDJlLTQ5ZjYtYmM3Zi1iMTE4MzJiZTg5NjEiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFkNzc5MjNmY2ZiMTBjY2U3ZmIxZDNiL21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTEwLTIwX18xNC0yOC0xMS5tcDMifQ==.mp3" length="211347060" type="audio/mpeg"/>
+      <pubDate>Tue, 20 Oct 2026 09:00:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/4c46cbe0-1d2e-49f6-bc7f-b11832be8961/images/b7ff4d8f-0677-489b-913c-bedb3ec701e0.png"/>
+      <itunes:duration>01:50:05</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>The Athena Wilson Story, Part 2</title>
       <link>https://podcasters.spotify.com/pod/show/brian17/episodes/The-Athena-Wilson-Story--Part-2-e3qnd7l</link>
       <description>&lt;p&gt;Part 2&lt;/p&gt;&lt;p&gt;This week, Pastor Brian shares the rest of Athena's story surrounding her drug addiction, but it's not the end of the story! She is a survivor and an overcomer! Her story is still being written one day at a time, but now there is hope, a family, and a future that continues to get brighter and brighter.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Don't miss the conclusion to this gripping and powerful story!&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;This podcast is a proud part of the Trek Geeks Podcast Network!&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Listen to more great podcasts at trekgeeks.com&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Become a Patreon supporter of this podcast: https://www.patreon.com/cw/thebriandonahuepodcast&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Follow Brian on Facebook:&lt;/p&gt;&lt;p&gt;https://www.facebook.com/therealpastorbrian&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Follow Brian on Instagram:&lt;/p&gt;&lt;p&gt;https://www.instagram.com/therealpastorbrian/&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Follow Brian on Bluesky:&lt;/p&gt;&lt;p&gt;https://bsky.app/profile/therealpastorbrian.bsky.social&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Become a part of the community on Facebook: https://www.facebook.com/groups/trekandjesus&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Become a part of the community on Instagram:&lt;/p&gt;&lt;p&gt;https://www.instagram.com/trekandjesus/&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Join the Trek and Jesus Discord to talk all things Trek:&lt;/p&gt;&lt;p&gt;https://discord.gg/jhwHP6px5N&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Listen to The BIG Sci-Fi Podcast:&lt;/p&gt;&lt;p&gt;https://trekgeeks.com/podcast/bigscifipodcast&lt;/p&gt;</description>
@@ -448,6 +595,21 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>SNW Season 4 - 2nd Half</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;We’re back aboard Pike's &lt;i&gt;&lt;em&gt;Enterprise&lt;/em&gt;&lt;/i&gt; (or is it Kirk's??) to break down &lt;i&gt;&lt;em&gt;Star Trek: Strange New Worlds&lt;/em&gt;&lt;/i&gt; Season 4, Episodes 7–10! Mike, Damian, and Lanita are joined by Jodi Pickens from the &lt;b&gt;&lt;strong&gt;Clonestar Podcast&lt;/strong&gt;&lt;/b&gt; and Derek from &lt;b&gt;&lt;strong&gt;Make It Sew&lt;/strong&gt;&lt;/b&gt; to discuss the latest adventures, character moments, twists, and big swings from our favorite crew.&lt;/p&gt;&lt;p&gt;What worked? What left us scratching our heads?  Join this queer, nerdy panel for opinions, laughs, and plenty of Trek talk as we explore the highs, lows, and everything in between. Engage!&lt;/p&gt;&lt;p&gt;🚀 Join the HFO Community!&lt;br /&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.patreon.com/hailingfrequenciesopen" rel="noopener noreferrer nofollow"&gt;https://www.patreon.com/hailingfrequenciesopen&lt;/a&gt;&lt;br /&gt;💬 Be part of the conversation on Discord: &lt;a href="https://discord.com/invite/BqWVXXXdW6" rel="noopener noreferrer nofollow"&gt;https://discord.com/invite/BqWVXXXdW6&lt;/a&gt;&lt;br /&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;br /&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;br /&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;br /&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment—it helps more Trek fans discover the show!&lt;br /&gt;🖖 Live Long and Prosper.&lt;/p&gt;</description>
+      <guid isPermaLink="false">26e97f8c-0667-4fd4-b26d-3f9ab101b63a</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/7c0876298cdca4ea1b782b9a1dce43530512835be2584cbf033261a6af6025fb/eyJlcGlzb2RlSWQiOiIyNmU5N2Y4Yy0wNjY3LTRmZDQtYjI2ZC0zZjlhYjEwMWI2M2EiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFiZjE2MzZjYjJmZTM4OTBlZTM5YzhhL21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTEwLTEyX18xNS0yLTEwLm1wMyJ9.mp3" length="231971674" type="audio/mpeg"/>
+      <pubDate>Tue, 13 Oct 2026 09:00:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://wesmith1017-lab.github.io/network-feed/artwork.jpg"/>
+      <itunes:duration>02:00:49</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>155</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Encounter at Farpoint</title>
       <link>https://podcasters.spotify.com/pod/show/spacecrimecontinuum/episodes/Encounter-at-Farpoint-e3qdghs</link>
       <description>&lt;p&gt;&lt;strong&gt;The one that puts humanity on trial.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Hello to our listeners, both old and new!&lt;/p&gt;&lt;p&gt;Welcome to Space Crime Continuum, the nonsensical Star Trek podcast that dares to ask the question: “Is this over yet?”&lt;/p&gt;&lt;p&gt;That’s right, we’re back, and we’re shaking things up! Haley and I love many things in the Star Trek universe, but one thing we love more than most is Star Trek: The Next Generation. So, we’re doing something we haven’t done in decades: a full-series rewatch, from the very beginning to the very end. Every episode. Every questionable decision. Every awkward early-season uniform. We’re going all in.&lt;/p&gt;&lt;p&gt;But why stop at just enjoying ourselves? That would be far too easy. Far too pleasant. No, we’ve decided to make things considerably more complicated by adding another thing we love: CRIME! We’re talking courts, punishment, prisons, the justice system, and all the questionable decisions that make for a good discussion.&lt;/p&gt;&lt;p&gt;In this episode, we kick things off with a little chat about jury duty. Have either of us had the honour of serving? What do we think about it? And how long does it take before we wander wildly off-topic? (Spoiler alert: not long.)&lt;/p&gt;&lt;p&gt;So, if you’re into lighthearted Star Trek discussions, true crime, questionable tangents, and two friends who can’t always stay on track, you’ve come to the right place. Join us as we boldly go where absolutely no conversation needs to go.&lt;/p&gt;&lt;p&gt;Follow along!&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Bluesky: @vanislandsara.bsky.social&lt;/p&gt;&lt;p&gt;X: @Vanislandsara&lt;/p&gt;&lt;p&gt;Instagram / Threads: @VanislandCrafts&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Thanks for listening, and remember: in space, no one can hear you commit a crime. Probably.&lt;/p&gt;&lt;p&gt;Music by &amp;lt;a href=&amp;quot;https://pixabay.com/users/luis_humanoide-12661853/?utm_source=link-attribution&amp;amp;utm_medium=referral&amp;amp;utm_campaign=music&amp;amp;utm_content=320323&amp;quot;&lt;/p&gt;&lt;p&gt;&amp;gt;Luis Humanoide&amp;lt;/a&amp;gt; from &amp;lt;a href=&amp;quot;https://pixabay.com//?utm_source=link-attribution&amp;amp;utm_medium=referral&amp;amp;utm_campaign=music&amp;amp;utm_content=320323&amp;quot;&amp;gt;Pixabay&amp;lt;/a&amp;gt;&lt;/p&gt;&lt;p&gt;pixabay.com&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;https://pixabay.com//?utm_source=link-attribution&amp;amp;utm_medium=referral&amp;amp;utm_campaign=music&amp;amp;utm_content=320323&lt;/p&gt;</description>
@@ -490,6 +652,21 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:explicit>no</itunes:explicit>
       <itunes:season>4</itunes:season>
       <itunes:episode>41</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>"Go Phlox Yourself" Hosts Holli &amp; Leigh Ellen</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;What happens when you revisit Star Trek: Enterprise through a feminist lens? 🚀&lt;/p&gt;&lt;p&gt;This week on Hailing Frequencies Open, we’re joined by Holli and Leigh Ellen from the podcast Go Phlox Yourself to talk about their Enterprise rewatch, why a feminist perspective brings new dimensions to the series, and what the show has to say about gender, representation, and Trek’s complicated history. Plus, we get to know Holli a little better!&lt;/p&gt;&lt;p&gt;Join us for a conversation about revisiting an often-debated Trek series, asking new questions about old episodes, and boldly going where feminist analysis takes us. 🖖 &lt;a href="https://gophloxyourself.com/" rel="noopener noreferrer nofollow"&gt;https://gophloxyourself.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🚀 Join the HFO Community!&lt;/p&gt;&lt;p&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.patreon.com/hailingfrequenciesopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.patreon.com/hailingfrequenciesopen&lt;/a&gt;&lt;/p&gt;&lt;p&gt;💬 Be part of the conversation on Discord: &lt;a href="https://discord.com/invite/BqWVXXXdW6" rel="noopener noreferrer nofollow" target="_blank"&gt;https://discord.com/invite/BqWVXXXdW6&lt;/a&gt;&lt;/p&gt;&lt;p&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;/p&gt;&lt;p&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow" target="_blank"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment. It helps more Trek fans discover the show!&lt;/p&gt;&lt;p&gt;🖖 Live Long and Prosper.&lt;/p&gt;</description>
+      <guid isPermaLink="false">4bf9b5a3-4dac-47f1-a8b1-156e62ce961c</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/8b412222129b7ca68e8fdaa88349fc8b877e9b835256d9f575468af2aee329ba/eyJlcGlzb2RlSWQiOiI0YmY5YjVhMy00ZGFjLTQ3ZjEtYThiMS0xNTZlNjJjZTk2MWMiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmE3YmQzMzUzNTkxNmRhYjVmMWQyOTc4L21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTEwLTJfXzE5LTIyLTMwLm1wMyJ9.mp3" length="139096964" type="audio/mpeg"/>
+      <pubDate>Tue, 06 Oct 2026 09:00:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/4bf9b5a3-4dac-47f1-a8b1-156e62ce961c/images/81e9d493-9a20-46c9-9610-b8d123b7274a.png"/>
+      <itunes:duration>01:12:27</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>154</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -550,6 +727,21 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:explicit>no</itunes:explicit>
       <itunes:season>4</itunes:season>
       <itunes:episode>39</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Stunt Performer Anita Nittoly</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;This week we’re joined by &lt;b&gt;&lt;strong&gt;Anita Nittoly&lt;/strong&gt;&lt;/b&gt;, a stunt performer, fight choreographer, and rigger whose work has helped bring the action of modern Trek!&lt;/p&gt;&lt;p&gt;Anita takes us behind the scenes of creating the fights, falls, stunts, and physical performances that make Trek’s biggest action moments believable. We talk about what goes into choreographing a fight for the screen, the difference between performing a stunt and making sure another performer can do it safely, and what it takes to build a career in the stunt world.&lt;/p&gt;&lt;p&gt;Plus, we get into Anita’s journey from dance and stage combat to working on some of the biggest shows in the Star Trek universe. It’s a conversation about creativity, collaboration, safety, and the people who literally put their bodies on the line to make Trek exciting!&lt;/p&gt;&lt;p&gt;&lt;a href="https://anitanittoly.com/" rel="noopener noreferrer nofollow"&gt;https://anitanittoly.com&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🚀 Join the HFO Community!&lt;br /&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.patreon.com/hailingfrequenciesopen" rel="noopener noreferrer nofollow"&gt;https://www.patreon.com/hailingfrequenciesopen&lt;/a&gt;&lt;br /&gt;💬 Be part of the conversation on Discord: &lt;a href="https://discord.com/invite/BqWVXXXdW6" rel="noopener noreferrer nofollow"&gt;https://discord.com/invite/BqWVXXXdW6&lt;/a&gt;&lt;br /&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;br /&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;br /&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;br /&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment—it helps more Trek fans discover the show!&lt;br /&gt;🖖 Live Long and Prosper.&lt;/p&gt;</description>
+      <guid isPermaLink="false">8673a344-40c3-43fb-a271-35a9f890db98</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/ff610900c9b52411de9a4d87175d4e50edec5f8fad24c35718d7d18caf5d686a/eyJlcGlzb2RlSWQiOiI4NjczYTM0NC00MGMzLTQzZmItYTI3MS0zNWE5Zjg5MGRiOTgiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmFiZTYxMTRiNTk5MjMyYWJkNDkyYjNjL21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTEwLTFfXzEzLTMzLTgubXAzIn0=.mp3" length="149372072" type="audio/mpeg"/>
+      <pubDate>Tue, 29 Sep 2026 09:00:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/8673a344-40c3-43fb-a271-35a9f890db98/images/dd018780-da71-496f-abdf-1e6401d6f23a.png"/>
+      <itunes:duration>01:17:48</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>153</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -672,6 +864,21 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Cosplayer Jessica Crouse!</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;This week on &lt;b&gt;Hailing Frequencies Open&lt;/b&gt;, we’re joined by lesbian cosplayer, actress, model, playwright, and all-around nerd &lt;b&gt;Jessica Crouse&lt;/b&gt;!&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Jessica talks with us about her journey into cosplay, bringing iconic characters like &lt;b&gt;Xena Warrior Princess, Seven of Nine, Jadzia Dax, Black Widow, and Bellatrix Lestrange&lt;/b&gt; to life, and what it means to create characters that resonate with the LGBTQ+ community. We also dive into convention culture, queer representation in fandom, the art and craft behind cosplay, and why sometimes the most important part of being a queer nerd is simply finding your people.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;And of course, because this is HFO, expect plenty of ridiculousness, some spicy opinions, and a whole lot of queer nerd energy!&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;www.instagram.com/jessicacrouse/&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;🚀 Join the HFO Community!&lt;br /&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.patreon.com/hailingfrequenciesopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.patreon.com/hailingfrequenciesopen&lt;/a&gt;&lt;br /&gt;💬 Be part of the conversation on Discord: &lt;a href="https://discord.com/invite/BqWVXXXdW6" rel="noopener noreferrer nofollow" target="_blank"&gt;https://discord.com/invite/BqWVXXXdW6&lt;/a&gt;&lt;br /&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;br /&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;br /&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow" target="_blank"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;br /&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment—it helps more Trek fans discover the show!&lt;br /&gt;🖖 Live Long and Prosper.&lt;/p&gt;</description>
+      <guid isPermaLink="false">e782528c-f7c6-453a-8d45-b21381345fdc</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/53fb1dedf3d43e7bc5d25a0254fd19b6af12e9537dba2a79cf7a6991330e5ce9/eyJlcGlzb2RlSWQiOiJlNzgyNTI4Yy1mN2M2LTQ1M2EtOGQ0NS1iMjEzODEzNDVmZGMiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmE0ZGFhNDlkNTQ2MWQ1MGQ5NTU4NjRiL21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTktMTlfXzIxLTM3LTUwLm1wMyJ9.mp3" length="185031514" type="audio/mpeg"/>
+      <pubDate>Tue, 22 Sep 2026 09:00:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/e782528c-f7c6-453a-8d45-b21381345fdc/images/d4ebe870-1d4e-4d12-a207-8eb9877df77c.png"/>
+      <itunes:duration>01:36:22</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>152</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Aaron Rosenberg</title>
       <link>https://podcasters.spotify.com/pod/show/bigscifipodcast/episodes/Aaron-Rosenberg-e3p52s6</link>
       <description>&lt;p&gt;&lt;strong&gt;Award Winning Author &lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The BIG Sci‑Fi crew welcomes award‑winning and best‑selling author Aaron Rosenberg, creator of the beloved DuckBob series and a prolific writer across science fiction, fantasy, tie‑in fiction, and more. Aaron brings sharp wit, deep craft knowledge, and a contagious enthusiasm for storytelling to this fun and insightful conversation.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Things to listen for in this conversation:&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Aaron’s Writing Journey: &lt;/p&gt;&lt;p&gt;How he got started, the twists and turns of his career, and what keeps him excited about writing after dozens of books across multiple genres.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;The DuckBob Universe:  &lt;/p&gt;&lt;p&gt;Aaron shares the origins of DuckBob, why readers connect with the series, and how humor and heart work together in his storytelling.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Genre‑Hopping as a Creative Strength:  &lt;/p&gt;&lt;p&gt;From sci‑fi to fantasy to tie‑in fiction, and even role playing games, Aaron talks about the challenges and joys of writing in different worlds — and how each genre sharpens different creative muscles.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Craft, Process, and Professionalism:  &lt;/p&gt;&lt;p&gt;The team digs into Aaron’s writing habits, how he approaches world‑building, and the discipline required to thrive as a full‑time author.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Why This Episode Stands Out:&lt;/p&gt;&lt;p&gt;Aaron’s versatility and passion make this conversation a treat for writers, readers, and sci‑fi fans alike. Whether you love quirky characters, expansive universes, or behind‑the‑scenes insights into the writing life, this episode delivers.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Perfect For Listeners Who Enjoy:&lt;/p&gt;&lt;p&gt;Sci‑fi and fantasy storytelling, tie‑in fiction and shared universes, author interviews, writing craft discussions, and humor‑infused sci‑fi like DuckBob!&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;This podcast is a proud part of the Trek Geeks Podcast Network!&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Check out all the great podcasts at: www.trekgeeks.com.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Follow us on Facebook: www.facebook.com/groups/thebigscifipodcast.&lt;/p&gt;&lt;p&gt;Follow us on Instagram: www.instagram.com/thebigscifipodcast.&lt;/p&gt;&lt;p&gt;Follow Adeena on Facebook: www.facebook.com/AdeenaMignognaAuthor.&lt;/p&gt;&lt;p&gt;Follow Brian on Facebook: www.facebook.com/therealpastorbrian.&lt;/p&gt;&lt;p&gt;Follow Cris on Facebook: www.facebook.com/crisafox.&lt;/p&gt;&lt;p&gt;Follow Steve on Facebook: www.facebook.com/stephen.mirkin.7.&lt;/p&gt;&lt;p&gt;Follow Adeena on Instagram: www.instagram.com/adeenamig.&lt;/p&gt;&lt;p&gt;Follow Brian on Instagram: www.instagram.com/therealpastorbrian.&lt;/p&gt;&lt;p&gt;Follow Cris on Instagram: www.instagram.com/cris_fox_.&lt;/p&gt;&lt;p&gt;Follow Steve on Instagram: www.instagram.com/mirkinstephen.&lt;/p&gt;&lt;p&gt;Check out Adeena’s website and her books: www.adeenamignogna.com.&lt;/p&gt;&lt;p&gt;Check out Brian’s Podcast, The Brian Donahue Podcast: www.trekgeeks.com/podcast/thebriandonahuepodcast.&lt;/p&gt;&lt;p&gt;Check out Cris’ YouTube channel: www.youtube.com/@yellingaboutstartrek1532.&lt;/p&gt;&lt;p&gt;Listen and purchase Brian’s original music: www.curios.com/briandonahue.&lt;/p&gt;&lt;p&gt;Read Brian’s book The Darkness and the Light on Amazon: www.a.co/d/0138w0rR.&lt;/p&gt;</description>
@@ -711,6 +918,19 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:author>We Are Starfleet: A Star Trek Podcast</itunes:author>
       <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46178875/46178875-1789651829364-ed846d88b20fc.jpg"/>
       <itunes:duration>01:29:49</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Prosthetic Artist Brandi Boulet</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;Ever wonder how Star Trek’s aliens go from an actor in a chair to a fully realized character? Hailing Frequencies Open goes behind the scenes with &lt;b&gt;Bradi Boulet&lt;/b&gt;, a talented prosthetic artist whose work has helped bring the worlds of &lt;i&gt;Star Trek: Discovery&lt;/i&gt; and &lt;i&gt;Star Trek: Starfleet Academy&lt;/i&gt; to life! 🖖&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.brandiboulet.com/" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.brandiboulet.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;🚀 Join the HFO Community!&lt;br /&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.patreon.com/hailingfrequenciesopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.patreon.com/hailingfrequenciesopen&lt;/a&gt;&lt;br /&gt;💬 Be part of the conversation on Discord: &lt;a href="https://discord.com/invite/BqWVXXXdW6" rel="noopener noreferrer nofollow" target="_blank"&gt;https://discord.com/invite/BqWVXXXdW6&lt;/a&gt;&lt;br /&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;br /&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfreqopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://linktr.ee/hailingfreqopen&lt;/a&gt;&lt;br /&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow" target="_blank"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;br /&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment—it helps more Trek fans discover the show!&lt;br /&gt;🖖 Live Long and Prosper.&lt;/p&gt;</description>
+      <guid isPermaLink="false">6cd7472b-a2b6-4ba4-a3bc-bf6264be3741</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/8c3c6cf33dd3e62a20e58bcb75d779e1ceef50183f63baa57c8a584be3b6a9d1/eyJlcGlzb2RlSWQiOiI2Y2Q3NDcyYi1hMmI2LTRiYTQtYTNiYy1iZjYyNjRiZTM3NDEiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmE1NThkMmZmNGNmMjhiNWI5OWIzNTIyL21pa2VzLXN0dWRpby1VdldPWC0yMDI2LTktMTNfXzE2LTQyLTM1Lm1wMyJ9.mp3" length="172796177" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Sep 2026 09:00:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/6cd7472b-a2b6-4ba4-a3bc-bf6264be3741/images/d528f4fa-581e-48e5-b8bf-6b7c875ff921.png"/>
+      <itunes:duration>01:30:00</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -836,6 +1056,21 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:episodeType>bonus</itunes:episodeType>
     </item>
     <item>
+      <title>SNW Season 4 - 1st Half</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;The crew of the &lt;b&gt;Hailing Frequencies Open&lt;/b&gt; is back aboard the Enterprise, and this time we’re breaking down the first SIX episodes of &lt;i&gt;Star Trek: Strange New Worlds&lt;/i&gt; Season 4!&lt;/p&gt;&lt;p&gt;Mike, Damian, and Lanita are joined by &lt;b&gt;Matt Jennings, Jodi Pickens, and Anna Rozay&lt;/b&gt; for a lively, hilarious, and occasionally VERY opinionated discussion of everything SNW has thrown at us so far. From the stories and character arcs to the big swings, questionable decisions, surprises, and those moments that had us yelling at the screen—we're getting into all of it.&lt;/p&gt;&lt;p&gt;What’s working? What isn’t? Which characters are stealing the show? And where does Season 4 rank among the best of &lt;i&gt;Strange New Worlds&lt;/i&gt; so far?&lt;/p&gt;&lt;p&gt;Come aboard as we laugh, argue, overanalyze, and boldly go through &lt;b&gt;Episodes 1–6 of Season 4!&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;⚠️ &lt;b&gt;SPOILER WARNING:&lt;/b&gt; This episode discusses &lt;i&gt;Strange New Worlds&lt;/i&gt; Season 4, Episodes 1–6 in detail. Watch the episodes before listening!&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Guest Info:&lt;/b&gt;&lt;br /&gt;Matt Jennings &lt;a href="https://www.instagram.com/1701blerd/" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.instagram.com/1701blerd/&lt;/a&gt;&lt;br /&gt;Jodi Pickens &lt;a href="https://www.instagram.com/jpickens01/" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.instagram.com/jpickens01/&lt;/a&gt;&lt;br /&gt;Anna Rozay &lt;a href="https://www.instagram.com/observationlounge2/" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.instagram.com/observationlounge2/&lt;/a&gt; &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;🚀 &lt;b&gt;Join the HFO Community!&lt;/b&gt;&lt;br /&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.patreon.com/hailingfrequenciesopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.patreon.com/hailingfrequenciesopen&lt;/a&gt;&lt;br /&gt;💬 Be part of the conversation on Discord: &lt;a href="https://discord.com/invite/BqWVXXXdW6" rel="noopener noreferrer nofollow" target="_blank"&gt;https://discord.com/invite/BqWVXXXdW6&lt;/a&gt;&lt;br /&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;br /&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfrequenciesopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://linktr.ee/hailingfrequenciesopen&lt;/a&gt;&lt;br /&gt;🔮 Trek Deck Tarot by: &lt;a href="https://deosildesigns.com/" rel="noopener noreferrer nofollow" target="_blank"&gt;https://deosildesigns.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment—it helps more Trek fans discover the show!&lt;/p&gt;&lt;p&gt;🖖 &lt;b&gt;Live Long and Prosper.&lt;/b&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">ada6b54e-92dd-452d-8119-2c30eb91faa5</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/3a1637ef6978c28f4ad26601da7f78b21f3793215657748708931364b0295278/eyJlcGlzb2RlSWQiOiJhZGE2YjU0ZS05MmRkLTQ1MmQtODExOS0yYzMwZWI5MWZhYTUiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmE5NzgzMDJiNWRkYTg2ZjA1MDM0OTlhL21pa2VzLXN0dWRpby1VdldPWC1jb21wb3Nlci0yMDI2LTktMl9fMy01OS0yOS5tcDMifQ==.mp3" length="250896866" type="audio/mpeg"/>
+      <pubDate>Tue, 08 Sep 2026 09:00:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/ada6b54e-92dd-452d-8119-2c30eb91faa5/images/b416a5b4-c0b1-4d31-a8e8-875d7dd3223e.png"/>
+      <itunes:duration>02:10:41</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>150</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Star Trek's 60 Greatest Moments: Episodes 50-41</title>
       <link>https://trekgeeks.libsyn.com/star-treks-60-greatest-moments-episodes-50-41</link>
       <description>&lt;p dir="ltr"&gt;Sixty years ago today, Star Trek premiered. The countdown rolls on.&lt;/p&gt; &lt;p dir="ltr"&gt;On this episode of Trek Geeks, Bill and Dan pick right back up with Star Trek's 60 Greatest Moments, moving into the next ten on Star Trek Day itself as we celebrate the franchise's 60th anniversary. Last time we cracked open the list with 60 through 51. This time the stakes climb a little higher and the picks start to sting a little more.&lt;/p&gt; &lt;p dir="ltr"&gt;We're counting down entries 50 through 41, ten more moments pulled from every corner of the final frontier. From the Original Series to the movies, from Next Gen to the modern era, these are the scenes that made us gasp, the lines we've been quoting for decades, and the beats that remind us why this franchise has lasted as long as it has. A few of these are locks you saw coming. Others are going to spark exactly the kind of "wait, how is that not higher?" reaction we live for.&lt;/p&gt; &lt;p dir="ltr"&gt;Half the fun of a countdown is the fight over it, and our live audience didn't hold back. If you've got your own picks, or a moment you'll never forgive us for leaving off, come find us on social and let us have it. With every installment, the list gets harder to argue about.&lt;/p&gt; &lt;p dir="ltr"&gt;Happy 60th, Star Trek. Here's to the next sixty.&lt;/p&gt; &lt;p dir="ltr"&gt;Trek Geeks: Thursday Night Geeks presented by FanSets streams live every other Thursday at 8pm ET on YouTube, Facebook, and Instagram. Live long and prosper. 🖖&lt;/p&gt;</description>
@@ -935,6 +1170,21 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:season>4</itunes:season>
       <itunes:episode>32</itunes:episode>
       <itunes:episodeType>bonus</itunes:episodeType>
+    </item>
+    <item>
+      <title>Khan!!! The Musical! Creator Brent Black</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;Falling smack in the middle of the Star Trek / Comedy / Musical theatre ven diagram, &lt;i&gt;Khan!!! The Musical!&lt;/i&gt; feels like it was written just for us!  We sit down with creator Brent Black to talk about the wild, hilarious, and surprisingly heartfelt journey of turning &lt;i&gt;Star Trek II: The Wrath of Khan&lt;/i&gt; into a stage musical. We get into the inspiration behind the show, the challenges of adapting Trek for the stage, the music, the comedy, and what it’s like taking one of fandom’s most legendary characters and making him sing!&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;🎭 &lt;b&gt;Khan!!! The Musical! &lt;/b&gt;&lt;a href="https://khanthemusical.com/" rel="noopener noreferrer nofollow" target="_blank"&gt;&lt;b&gt;https://khanthemusical.com/&lt;/b&gt;&lt;/a&gt;&lt;b&gt; &lt;/b&gt;&lt;br /&gt;🖖 &lt;b&gt;Hailing Frequencies Open&lt;/b&gt; — where queer, ridiculous, and thoughtful Trek conversations collide!&lt;/p&gt;&lt;p&gt;🚀 Join the HFO Community!&lt;br /&gt;🤩 Patreon (There’s a Free Option too): &lt;a href="https://www.patreon.com/hailingfrequenciesopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://www.patreon.com/hailingfrequenciesopen&lt;/a&gt;&lt;br /&gt;💬 Be part of the conversation on Discord: &lt;a href="https://discord.com/invite/BqWVXXXdW6" rel="noopener noreferrer nofollow" target="_blank"&gt;https://discord.com/invite/BqWVXXXdW6&lt;/a&gt;&lt;br /&gt;☕ Buy us a coffee: &lt;a href="https://ko-fi.com/hailingfreqopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://ko-fi.com/hailingfreqopen&lt;/a&gt;&lt;br /&gt;📱 Follow HFO: &lt;a href="https://linktr.ee/hailingfrequenciesopen" rel="noopener noreferrer nofollow" target="_blank"&gt;https://linktr.ee/hailingfrequenciesopen&lt;/a&gt;&lt;br /&gt;⭐ If you enjoyed this episode, please Like, Subscribe, and leave a comment—it helps more Trek fans discover the show!&lt;/p&gt;&lt;p&gt;&lt;b&gt;Guest Info:&lt;/b&gt; Brent Black —&lt;a href="https://brentalfloss.com/" rel="noopener noreferrer nofollow" target="_blank"&gt; &lt;/a&gt;&lt;a href="https://brentalfloss.com" rel="noopener noreferrer nofollow" target="_blank"&gt;https://brentalfloss.com&lt;/a&gt;&lt;/p&gt;&lt;p&gt;🖖 Live Long and Prosper.&lt;/p&gt;</description>
+      <guid isPermaLink="false">e8c68758-f4ba-4f4d-b1ba-bd2b566e9ce8</guid>
+      <enclosure url="https://api.riverside.com/hosting-analytics/media/d2857d6092ef1d04e85a3fbb41d6987e1bc23db68d4e0a2d84e2b64be891fbd8/eyJlcGlzb2RlSWQiOiJlOGM2ODc1OC1mNGJhLTRmNGQtYjFiYS1iZDJiNTY2ZTljZTgiLCJwb2RjYXN0SWQiOiI5MzNmOTlhNi03NzFjLTRiNWQtOWVkOS03NWRiMGFlMDlhYjkiLCJhY2NvdW50SWQiOiI2OTg4ZmY0YzEyMGMwYTFhNTFlZWYwNDYiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmE4NTBkZTkxNzg2YzIxY2FkMTJiMTY0L21pa2VzLXN0dWRpby1VdldPWC1jb21wb3Nlci0yMDI2LTgtMTlfXzMtNTktNS5tcDMifQ==.mp3" length="252042910" type="audio/mpeg"/>
+      <pubDate>Tue, 01 Sep 2026 09:00:00 +0000</pubDate>
+      <itunes:author>Hailing Frequencies Open Podcast</itunes:author>
+      <itunes:image href="https://hosting-media.riverside.com/media/podcasts/933f99a6-771c-4b5d-9ed9-75db0ae09ab9/episodes/e8c68758-f4ba-4f4d-b1ba-bd2b566e9ce8/images/fdaa3014-6b30-489e-807f-5fba7b76faec.png"/>
+      <itunes:duration>02:11:16</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>149</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
       <title>Big Bug</title>
@@ -1392,286 +1642,6 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46178875/46178875-1785414235402-f9dd527bfa43d.jpg"/>
       <itunes:duration>00:59:32</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Nicholas Meyer</title>
-      <link>https://podcasters.spotify.com/pod/show/bigscifipodcast/episodes/Nicholas-Meyer-e3mi482</link>
-      <description>&lt;p&gt;Best Selling Author and Film Director &lt;/p&gt;&lt;p&gt;We are thrilled to kick off a brand-new season of The BIG Sci-Fi Podcast with an extraordinary special guest: Nicholas Meyer — bestselling author and legendary filmmaker.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Nicholas Meyer is the brilliant mind behind such iconic films as Star Trek II: The Wrath of Khan, as well as a celebrated author whose work has captivated readers for decades.&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;In this fascinating conversation, we talk about his remarkable life and career, his passion for Shakespeare, his deep interest in history, the stories and ideas that have inspired him, and so much more!&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Whether you're a lifelong Star Trek fan, a lover of great literature and history, or simply fascinated by the creative minds behind some of our favorite stories, you won't want to miss this very special season premiere!&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Learn more about Nicholas Meyer and his work on his website: &lt;/p&gt;&lt;p&gt;https://www.nicholas-meyer.com/&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;This podcast is a proud part of the Trek Geeks Podcast Network! Learn more about Trek Geeks, listen to The BIG Sci-Fi Podcast, and discover other great podcasts: &lt;/p&gt;&lt;p&gt;https://trekgeeks.com/&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Follow The BIG Sci-Fi Podcast on Facebook: https://www.facebook.com/groups/thebigscifipodcast&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Follow us on Instagram: https://www.instagram.com/thebigscifipodcast/&lt;/p&gt;</description>
-      <guid isPermaLink="false">1d152c47-11a7-4716-a064-9d3a3ff79b6f</guid>
-      <enclosure url="https://anchor.fm/s/e3caae34/podcast/play/123326146/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-26%2Fffd31c14-4be7-179e-3562-c8fa54d722c2.mp3" length="82002009" type="audio/mpeg"/>
-      <pubDate>Tue, 28 Jul 2026 07:00:00 +0000</pubDate>
-      <itunes:author>The BIG Sci-Fi Podcast</itunes:author>
-      <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/38117109/38117109-1785028122027-3c2ff676023a6.jpg"/>
-      <itunes:duration>00:48:31</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:season>11</itunes:season>
-      <itunes:episode>1</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>New Season, New Adventures</title>
-      <link>https://podcasters.spotify.com/pod/show/brian17/episodes/New-Season--New-Adventures-e3mgv8j</link>
-      <description>&lt;p&gt;&lt;strong&gt;Working through adversity &lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Season 2 debuts with Pastor Brian sharing a story from his recent family vacation. You don't want to miss how he brings Star Trek into the adventure and all the mishaps that happened along the way as he traveled through New York, Maine, and Massachusetts. &lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;This podcast is a proud part of the Trek Geeks Podcast Network! &lt;/p&gt;&lt;p&gt;Check out all the great podcasts here: https://trekgeeks.com/&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;This podcast is a production of Trek and Jesus.&lt;/p&gt;&lt;p&gt;Follow us on Facebook: https://www.facebook.com/groups/trekandjesus&lt;/p&gt;&lt;p&gt;Follow us on Instagram: https://www.instagram.com/trekandjesus/&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Become a Patreon supporter of The Brian Donahue Podcast:&lt;/p&gt;&lt;p&gt;https://www.patreon.com/cw/thebriandonahuepodcast&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Listen to Brian's original music: https://www.reverbnation.com/briantdonahue&lt;/p&gt;</description>
-      <guid isPermaLink="false">d6179ad3-e7a8-432a-b1b4-f8ae71e5dda4</guid>
-      <enclosure url="https://anchor.fm/s/10dd8986c/podcast/play/123288275/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-24%2F01a4b105-0690-4792-85cd-c41bb7ad36b4.mp3" length="58462341" type="audio/mpeg"/>
-      <pubDate>Mon, 27 Jul 2026 07:00:00 +0000</pubDate>
-      <itunes:author>The Brian Donahue Podcast</itunes:author>
-      <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45172659/45172659-1784931433029-dcff2644f9369.jpg"/>
-      <itunes:duration>00:34:29</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:season>2</itunes:season>
-      <itunes:episode>1</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Ep: 091 The Last One Standing | Review Star Trek: Enterprise "Cease Fire"</title>
-      <link>https://www.trekgeeks.com</link>
-      <description>&lt;p&gt;&lt;a href="https://www.buzzsprout.com/2302178/fan_mail/new" target="_blank"&gt;Communications Open&lt;/a&gt;&lt;/p&gt;&lt;p&gt;When a territorial dispute between the Andorians and the Vulcans threatens to erupt into open conflict, Archer and the Enterprise must bridge the divide and forge a lasting peace between the two worlds.&lt;br /&gt;&lt;br /&gt;Special Guest: John Baker&lt;/p&gt;&lt;p&gt;NOTE: These episodes are from a live broadcast that you can view on my YouTube channel, @CrusherConvo. You can also find me on Instagram, Threads, BlueSky, and TikTok! I am not affiliated with Gates McFadden or her team. This is a fanbase podcast that admires and enjoys her work!&lt;/p&gt;&lt;p&gt;Website: CrusherConvo.com&lt;br /&gt;TeePublic: teepublic.com/user/crusher-convo&lt;br /&gt;Patreon: patreon.com/CrusherConvo&lt;br /&gt;Buy me a Coffee: buymeacoffee.com/crusherconvo &lt;br /&gt;Trek Geeks Network: Trekgeeks.com&lt;br /&gt;Fansets: Fansets.com (Code: &amp;quot;TrekGeeks&amp;quot; for 10% off)&lt;br /&gt;Cherry Tree: MyCherryTree.com (Code: &amp;quot;CrusherConvo6&amp;quot; for 6% off)&lt;/p&gt;&lt;p&gt;&lt;a href="https://buymeacoffee.com/crusherconvo" rel="payment"&gt;Support the show&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">Buzzsprout-19550713</guid>
-      <enclosure url="https://www.buzzsprout.com/2302178/episodes/19550713-ep-091-the-last-one-standing-review-star-trek-enterprise-cease-fire.mp3" length="32637634" type="audio/mpeg"/>
-      <pubDate>Sun, 26 Jul 2026 13:00:00 +0000</pubDate>
-      <itunes:author>Crusher Convo Podcast</itunes:author>
-      <itunes:image href="https://storage.buzzsprout.com/egtqeax0wbcc9o5c7ftowyqvhh9v?.jpg"/>
-      <itunes:duration>2715</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:season>4</itunes:season>
-      <itunes:episode>25</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Star Trek's 60 Greatest Moments: #60-51</title>
-      <link>https://trekgeeks.libsyn.com/star-treks-60-greatest-moments-60-51</link>
-      <description>&lt;p class="font-claude-response-body break-words whitespace-normal" dir="ltr"&gt;The road to 60 years of Star Trek starts here.&lt;/p&gt; &lt;p class="font-claude-response-body break-words whitespace-normal" dir="ltr"&gt;In this episode of Trek Geeks, Bill and Dan launch an all new series counting down Star Trek's 60 Greatest Moments, building right up to the franchise's 60th anniversary this September. Six decades, hundreds of hours of television and film, and one impossible question: which moments actually made the cut? The countdown begins now.&lt;/p&gt; &lt;p class="font-claude-response-body break-words whitespace-normal" dir="ltr"&gt;This time out, the guys open with entries 60 through 51, the first ten slots in a list that spans every era of the final frontier. From the Original Series to the movies, from Next Gen to the modern shows, these are the scenes, the lines, and the gut punches that earned their spot. Some picks you will nod right along with, a few you will want to argue about, and at least one that will have you shouting "that is only number 57?" at your earbuds.&lt;/p&gt; &lt;p class="font-claude-response-body break-words whitespace-normal" dir="ltr"&gt;The best part of a countdown like this is the debate, and we want to hear yours. Which moments are you already worried we left off? What did we rank too low? Reach out and let us know, because your picks help shape where this conversation goes over the coming weeks.&lt;/p&gt; &lt;p class="font-claude-response-body break-words whitespace-normal" dir="ltr"&gt;If you enjoy the show, follow or subscribe wherever you listen, leave a rating and a review, and share this one with a fellow fan. Then settle in as we begin the countdown to 60. Live long and prosper.&lt;/p&gt;</description>
-      <guid isPermaLink="false">5c0ec9c8-afd1-481b-b4fc-f8dd0486b050</guid>
-      <enclosure url="https://traffic.libsyn.com/secure/trekgeeks/tg340.mp3?dest-id=242244" length="94870380" type="audio/mpeg"/>
-      <pubDate>Fri, 24 Jul 2026 18:16:00 +0000</pubDate>
-      <itunes:author>Trek Geeks: A Star Trek Podcast</itunes:author>
-      <itunes:image href="https://static.libsyn.com/p/assets/c/7/1/0/c710a298e7b8c48a16c3140a3186d450/tg340-20260724-0w5r9wv6gj.jpg"/>
-      <itunes:duration>01:05:43</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>340</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Strange New Worlds: Valles Marineris</title>
-      <link>https://podcasters.spotify.com/pod/show/trek-geeks5/episodes/Strange-New-Worlds-Valles-Marineris-e3mcm4s</link>
-      <description>&lt;p&gt;&lt;strong&gt;The Valley of Marinara Sauce &lt;/strong&gt;&lt;/p&gt;&lt;p&gt;STRANGE NEW WORLDS is back with season four, opening with Valles Marineris: Join your hosts Mike Slamer, Ashley Thomas, Ian Buckley and our resident scotsman Craig McKenzie as we unpack the events of the episode. Straight from the Golden Age of science fiction, the opening episode of season four takes us on a resounding adventure and begs us to ask &amp;quot;what if?&amp;quot; &lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;HOSTED BY&lt;/p&gt;&lt;p&gt;Ashley Thomas, Craig McKenzie, Ian Buckley, and Mike Slamer&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;SUPPORT &lt;/p&gt;&lt;p&gt;⁠⁠⁠⁠https://www.buymeacoffee.com/wearestarfleet⁠⁠⁠&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Produced by Mike Slamer &lt;/p&gt;&lt;p&gt;Original Music by Anthony Fuscaldo &lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Follow the show and join in the conversation on Bluesky at ⁠⁠⁠⁠StarfleetPod.bsky.social⁠⁠⁠⁠ and Instagram ⁠⁠⁠⁠@StarfleetPod⁠⁠⁠⁠. &lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;All our links: ⁠⁠⁠www.wearestarfleetpod.com⁠⁠⁠&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Part of the TREK GEEKS Network of Podcasts! www.trekgeeks.com&lt;/p&gt;</description>
-      <guid isPermaLink="false">a068b242-88bd-4acb-b733-c69bf5e0f5e1</guid>
-      <enclosure url="https://anchor.fm/s/113d7f58c/podcast/play/123147868/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-21%2F408c2586-aa6c-89bc-316e-ef6ed46d1b12.mp3" length="82707885" type="audio/mpeg"/>
-      <pubDate>Thu, 23 Jul 2026 13:01:00 +0000</pubDate>
-      <itunes:author>We Are Starfleet: A Star Trek Podcast</itunes:author>
-      <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46178875/46178875-1784677823916-7ea2af593bfad.jpg"/>
-      <itunes:duration>01:08:44</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>E177: Borg-ing. Borg-ing HARD</title>
-      <link>https://secretfriendsunite.com/code-47-star-trek-talk/c47e177</link>
-      <description>We are Borg-ing it up in this episode’s RANDOM ‘SODE, landing on STAR TREK VOYAGER’S third Season episode “Unity.” Then we move on to “Best &amp; Worst Top Fives” of criminally-underrated animated STAR TREK: PRODIGY. 
-
-Use the discount code TREKGEEKS for 10% of your entire order at FanSets.com. Spend more than $30 and automatically get free shipping in the U.S.!!!
-
-Drop us a line at secretfriendsunite@gmail.com and let us know what you’re enjoying in the ‘world of nerd’ and we might feature your comments on the show! 
-
-Find us online at secretfriendsunite.com for ALL of our episodes, additional content and bios of our SFU Network stars!
-
-Hear Peter on STARSHIP EXCELSIOR at https://starshipexcelsior.com/episodes/#s6
-
-Subscribe to our podcasts on Apple and Spotify
-
-Hit us up on Threads, Instagram &amp; BlueSky: @Secret.Friends.Unite, @Secretfriendsunite, @TheCeeThree
-
-Check out our LinkTree for all the ways to reach us
-
-Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</description>
-      <guid isPermaLink="false">5f2b5a9c8862a31a00703f95:604bcfa0bd08ec607cdda657:6a5cfd311feb216791987d5f</guid>
-      <enclosure url="https://pdcn.co/e/static1.squarespace.com/static/5f2b5a9c8862a31a00703f95/t/6a5cfd5565979533567605e1/1785690005023/177.mp3" length="69366048" type="audio/mpeg"/>
-      <pubDate>Mon, 20 Jul 2026 22:00:11 +0000</pubDate>
-      <itunes:author>Code 47 - Star Trek Talk</itunes:author>
-      <itunes:image href="https://wesmith1017-lab.github.io/network-feed/artwork.jpg"/>
-      <itunes:duration>1:16:44</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>177</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Chris Myers Was Waiting for Our Call</title>
-      <link>https://syfysistas.libsyn.com/chris-myers-was-waiting-for-our-call</link>
-      <description>&lt;p&gt;Obie Award Winner &lt;/p&gt; &lt;p&gt;Turns out, Chris Myers was waiting for our call. We first came to know the Obie Award-winning actor and producer as Nurse Dana Gamble on Star Trek: Strange New Worlds. We tried to connect during his Season 3 guest run, but the interview never happened. Then we met Chris at Trek Long Island and discovered he had been waiting to hear from us too. Now starring on Broadway as Juan de Marcos in the Tony Award-winning Buena Vista Social Club, Chris finally joins the SyFy Sistas for the conversation we were all waiting to have. *Special guest appearance by Princess Leila🐈‍⬛ Follow our guest: 🌐 https://www.chrismyersinc.com/bio 📸 https://www.instagram.com/chrismyersinc/ 🌐Drama Club https://www.dramaclub.org/&lt;/p&gt; &lt;p&gt;🎧Subscribe and don't miss a single episode of Season 6! ______________________________________________ DO NOT FORGET TO LISTEN TO TAWNY NEWSOME MESSAGE AT THE END ⛰️Fine Alpinist Ranch: Independent art needs time, support, and space to thrive. That's the vision behind Fine Alpinist Ranch, Tawny Newsome's creative home for independent artists. A limited number of Fine Alpinist Ranch Supporter Seats are available for the SyFy Sistas Patreon Thank You Dinner at STLV. Reserve your seat, then make a minimum $250 donation to Fine Alpinist Ranch. Be sure to enter SYFY in the memo field at checkout to confirm your reservation. Reserve a Supporter Seat: https://www.eventbrite.com/e/1992084897554?aff=oddtdtcreator __________________________________________________ Associate Producers: Sailor Marj, Karen Dramera &amp; Stephanie Baker Logo: Dena Massenburg Music: "Poppin off the Rip" by RAGE (YouTube Audio Library)&lt;/p&gt; &lt;p&gt;The SyFy Sistas Podcast — named 2025 Best All-Around Star Trek Podcast by TrekMovie&lt;/p&gt; &lt;p&gt;Support us on Patreon: patreon.com/syfysistas Subscribe, Like, Share: linktr.ee/syfysistas Find us on The Trek Geeks Podcasts Network: trekgeeks.com&lt;/p&gt; &lt;p&gt;FanSets — Our pins have character. Thanks to FanSets for being the presenting sponsor of the Trek Geeks Podcasts. Use the exclusive code in this episode for 10% off: fansets.com&lt;/p&gt; &lt;p&gt;💫The SyFy Sistas Podcast is a SyFy Sistas Inc. Production.&lt;/p&gt;</description>
-      <guid isPermaLink="false">682da198-df7e-474b-abf8-3cab274e0d05</guid>
-      <enclosure url="https://traffic.libsyn.com/secure/syfysistas/sfs614.mp3?dest-id=2634533" length="89074514" type="audio/mpeg"/>
-      <pubDate>Fri, 17 Jul 2026 07:00:00 +0000</pubDate>
-      <itunes:author>SyFy Sistas</itunes:author>
-      <itunes:image href="https://static.libsyn.com/p/assets/7/d/8/e/7d8e67fc87bbee43d959afa2a1bf1c87/sfs614.jpg"/>
-      <itunes:duration>01:01:45</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:season>6</itunes:season>
-      <itunes:episode>14</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Ep: 090  The Forgotten Memories | Review of Star Trek: Voyager's "Remember"</title>
-      <link>https://www.trekgeeks.com</link>
-      <description>&lt;p&gt;&lt;a target="_blank" href="https://www.buzzsprout.com/2302178/fan_mail/new"&gt;Communications Open&lt;/a&gt;&lt;/p&gt;&lt;p&gt;When B&amp;apos;Elanna begins having strange dreams of another life, she sets out to discover whether they are meaningless fantasies or something far more significant.&lt;/p&gt;&lt;p&gt;Special Guest: Patrick from It&amp;apos;s Got Star Trek Podcast&lt;/p&gt;&lt;p&gt;NOTE: These episodes are from a live broadcast that you can view on my YouTube channel, @CrusherConvo. You can also find me on Instagram, Threads, BlueSky, and TikTok! I am not affiliated with Gates McFadden or her team. This is a fanbase podcast that admires and enjoys her work!&lt;/p&gt;&lt;p&gt;Website: CrusherConvo.com&lt;br/&gt;TeePublic: teepublic.com/user/crusher-convo&lt;br/&gt;Patreon: patreon.com/CrusherConvo&lt;br/&gt;Buy me a Coffee: buymeacoffee.com/crusherconvo &lt;br/&gt;Trek Geeks Network: Trekgeeks.com&lt;br/&gt;Fansets: Fansets.com (Code: &amp;quot;TrekGeeks&amp;quot; for 10% off)&lt;br/&gt;Cherry Tree: MyCherryTree.com (Code: &amp;quot;CrusherConvo6&amp;quot; for 6% off)&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://buymeacoffee.com/crusherconvo"&gt;Support the show&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">Buzzsprout-19410589</guid>
-      <enclosure url="https://www.buzzsprout.com/2302178/episodes/19410589-ep-090-the-forgotten-memories-review-of-star-trek-voyager-s-remember.mp3" length="32570478" type="audio/mpeg"/>
-      <pubDate>Sun, 12 Jul 2026 06:00:00 +0000</pubDate>
-      <itunes:author>Crusher Convo Podcast</itunes:author>
-      <itunes:image href="https://storage.buzzsprout.com/3mloe5umqhzztqgy9lkpv472pb17?.jpg"/>
-      <itunes:duration>2710</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:season>4</itunes:season>
-      <itunes:episode>24</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Star Trek: First Contact @ 30 Years Old</title>
-      <link>https://podcasters.spotify.com/pod/show/trek-geeks5/episodes/Star-Trek-First-Contact--30-Years-Old-e3lo63d</link>
-      <description>&lt;p&gt;Does it hold up? (Spoiler Alert: YES)&lt;/p&gt;&lt;p&gt;The crew of the pod at WE ARE STARFLEET takes a look back at the iconic hit film STAR TREK FIRST CONTACT which premiered 30 years ago in 1996. We ask silly questions such as, &amp;quot;did you like it?&amp;quot; and &amp;quot;is it better than NEMESIS?&amp;quot; FIRST CONTACT has had an outsized impact on the franchise's history, re-introducing the Borg and establishing 'canon events' that have had repercussions that last to this day. Take a break from doomscrolling and join Mike, Ashley, Ian, and Craig for a stroll down memory lane. &lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;HOSTED BY&lt;/p&gt;&lt;p&gt;Ashley Thomas, Craig McKenzie, Ian Buckley, and Mike Slamer&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;SUPPORT &lt;/p&gt;&lt;p&gt;Help support our show, earn bragging rights, and more! &lt;/p&gt;&lt;p&gt;⁠⁠⁠⁠https://www.buymeacoffee.com/wearestarfleet⁠⁠⁠&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Produced by Mike Slamer &lt;/p&gt;&lt;p&gt;Original Music by Anthony Fuscaldo &lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Follow the show and join in the conversation on Bluesky at ⁠⁠⁠⁠StarfleetPod.bsky.social⁠⁠⁠⁠ and Instagram ⁠⁠⁠⁠@StarfleetPod⁠⁠⁠⁠. &lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;All our links: ⁠⁠⁠www.wearestarfleetpod.com⁠⁠⁠&lt;/p&gt;&lt;p&gt;Part of the TREK GEEKS Network of Podcasts! www.trekgeeks.com&lt;/p&gt;</description>
-      <guid isPermaLink="false">096a20c9-1b8a-49ef-a92b-f747e2c8548b</guid>
-      <enclosure url="https://anchor.fm/s/113d7f58c/podcast/play/122476077/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-6%2Fa66a345d-15de-c359-bd5f-1a9442566106.mp3" length="92315474" type="audio/mpeg"/>
-      <pubDate>Thu, 09 Jul 2026 07:00:00 +0000</pubDate>
-      <itunes:author>We Are Starfleet: A Star Trek Podcast</itunes:author>
-      <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46178875/46178875-1783373212189-31d86a280173e.jpg"/>
-      <itunes:duration>01:16:40</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>E176: A Raging Ball of Traumatic Bitterness</title>
-      <link>https://secretfriendsunite.com/code-47-star-trek-talk/c47e176</link>
-      <description>Chris from THE TRANSPORTER ROOM Podcast joins us as Faith of the Heart reigns supreme on RANDOM ‘SODE, landing on STAR TREK ENTERPRISE’S third Season episode “Similitude.” Then we catch up with Jean-Luc and talk about the “Best &amp; Worst Top Fives” of STAR TREK: PICARD. 
-
-Find THE TRANSPORTER ROOM on YouTube and all socials!
-
-Use the discount code TREKGEEKS for 10% of your entire order at FanSets.com. Spend more than $30 and automatically get free shipping in the U.S.!!!
-
-Drop us a line at secretfriendsunite@gmail.com and let us know what you’re enjoying in the ‘world of nerd’ and we might feature your comments on the show! 
-
-Find us online at secretfriendsunite.com for ALL of our episodes, additional content and bios of our SFU Network stars!
-
-Hear Peter on STARSHIP EXCELSIOR at https://starshipexcelsior.com/episodes/#s6
-
-Subscribe to our podcasts on Apple and Spotify
-
-Hit us up on Threads, Instagram &amp; BlueSky: @Secret.Friends.Unite, @Secretfriendsunite, @TheCeeThree
-
-Check out our LinkTree for all the ways to reach us
-
-Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</description>
-      <guid isPermaLink="false">5f2b5a9c8862a31a00703f95:604bcfa0bd08ec607cdda657:6a49554e5875c345578f3df3</guid>
-      <enclosure url="https://pdcn.co/e/static1.squarespace.com/static/5f2b5a9c8862a31a00703f95/t/6a49556ba6b2453ac8c9d2a2/1784479025451/176.mp3" length="85991664" type="audio/mpeg"/>
-      <pubDate>Mon, 06 Jul 2026 22:00:46 +0000</pubDate>
-      <itunes:author>Code 47 - Star Trek Talk</itunes:author>
-      <itunes:image href="https://wesmith1017-lab.github.io/network-feed/artwork.jpg"/>
-      <itunes:duration>1:36:39</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>176</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Ep: 089  "Dreaming Big" | Conversation with Martin Roth</title>
-      <link>https://www.trekgeeks.com</link>
-      <description>&lt;p&gt;&lt;a href="https://www.buzzsprout.com/2302178/fan_mail/new" target="_blank"&gt;Communications Open&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sit down and enjoy this wonderful conversation I had with the CEO of Cherry Tree INC, Martin Roth. He talks about his love for Trek and how his company came to be!&lt;/p&gt;&lt;p&gt;NOTE: These episodes are from a live broadcast that you can view on my YouTube channel, @CrusherConvo. You can also find me on Instagram, Threads, BlueSky, and TikTok! I am not affiliated with Gates McFadden or her team. This is a fanbase podcast that admires and enjoys her work!&lt;/p&gt;&lt;p&gt;Website: CrusherConvo.com&lt;br /&gt;TeePublic: teepublic.com/user/crusher-convo&lt;br /&gt;Patreon: patreon.com/CrusherConvo&lt;br /&gt;Buy me a Coffee: buymeacoffee.com/crusherconvo &lt;br /&gt;Trek Geeks Network: Trekgeeks.com&lt;br /&gt;Fansets: Fansets.com (Code: &amp;quot;TrekGeeks&amp;quot; for 10% off)&lt;br /&gt;Cherry Tree: MyCherryTree.com (Code: &amp;quot;CrusherConvo6&amp;quot; for 6% off)&lt;/p&gt;&lt;p&gt;&lt;a href="https://buymeacoffee.com/crusherconvo" rel="payment"&gt;Support the show&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">Buzzsprout-19410575</guid>
-      <enclosure url="https://www.buzzsprout.com/2302178/episodes/19410575-ep-089-dreaming-big-conversation-with-martin-roth.mp3" length="32200197" type="audio/mpeg"/>
-      <pubDate>Sun, 05 Jul 2026 06:00:00 +0000</pubDate>
-      <itunes:author>Crusher Convo Podcast</itunes:author>
-      <itunes:image href="https://storage.buzzsprout.com/poagl5olvwarx30u32psmfpyp0a3?.jpg"/>
-      <itunes:duration>2678</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:season>4</itunes:season>
-      <itunes:episode>23</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>The Scenes That Defined Starfleet Academy</title>
-      <link>https://syfysistas.libsyn.com/the-scenes-that-defined-starfleet-academy</link>
-      <description>&lt;p&gt;The SyFy Sistas Scene Draft&lt;/p&gt; &lt;p&gt;Some scenes deserve a conversation all their own.&lt;/p&gt; &lt;p&gt;The SyFy Sistas revisit Season 1 of "Star Trek: Starfleet Academy" one scene at a time. Each of us brings our picks across five categories: the scene that changed how we looked at a character, broke our heart, made us fall in love with Star Trek all over again, hit differently on a rewatch, and was better than the entire episode.&lt;/p&gt; &lt;p&gt;Three Sistas. Fifteen scenes. Every pick has a story.&lt;/p&gt; &lt;p&gt;🎧Subscribe and don't miss a single episode of Season 6! &lt;/p&gt; &lt;p&gt; ______________________________________________ Associate Producers: Sailor Marj, Karen Dramera &amp; Stephanie Baker Logo: Dena Massenburg Music: "Poppin off the Rip" by RAGE (YouTube Audio Library) The SyFy Sistas Podcast — named 2025 Best All-Around Star Trek Podcast by TrekMovie&lt;/p&gt; &lt;p&gt;Support us on Patreon: &lt;a href="http://patreon.com/syfysistas"&gt;patreon.com/syfysistas&lt;/a&gt; Subscribe, Like, Share: &lt;a href="http://linktr.ee/syfysistas"&gt;linktr.ee/syfysistas&lt;/a&gt; &lt;/p&gt; &lt;p&gt;Find us on The Trek Geeks Podcasts Network: &lt;a href="http://trekgeeks.com"&gt;trekgeeks.com&lt;/a&gt;&lt;/p&gt; &lt;p&gt;FanSets — Our pins have character. Thanks to FanSets for being the presenting sponsor of the Trek Geeks Podcasts. Use the exclusive code in this episode for 10% off: &lt;a href="http://fansets.com"&gt;fansets.com&lt;/a&gt;&lt;/p&gt; &lt;p&gt;💫The SyFy Sistas Podcast is a SyFy Sistas Inc. Production.&lt;/p&gt;</description>
-      <guid isPermaLink="false">e87fd6db-ae72-45de-acc9-c7ddcb0808e8</guid>
-      <enclosure url="https://traffic.libsyn.com/secure/syfysistas/sfs613.mp3?dest-id=2634533" length="93594613" type="audio/mpeg"/>
-      <pubDate>Fri, 03 Jul 2026 07:00:00 +0000</pubDate>
-      <itunes:author>SyFy Sistas</itunes:author>
-      <itunes:image href="https://static.libsyn.com/p/assets/4/9/4/5/4945b367d881826416c3140a3186d450/sfs613-20260702-anyfil1f5w.jpg"/>
-      <itunes:duration>01:04:48</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:season>6</itunes:season>
-      <itunes:episode>13</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Artificial Intelligence &amp; Star Trek</title>
-      <link>https://trekgeeks.libsyn.com/artificial-intelligence-star-trek</link>
-      <description>&lt;p&gt;This week on Trek Geeks, Bill and Dan are pointing the sensors straight at the elephant in the room: artificial intelligence. From Data's quest to be more human to the Doctor demanding his own holonovel rights, Star Trek has been wrestling with what it means for a machine to think, feel, and occasionally take over the ship for the better part of sixty years. We dig into the franchise's best and weirdest takes on AI and ask what the writers got right, what they got hilariously wrong, and what suddenly feels a little too close to home.&lt;/p&gt; &lt;p&gt;Of course, you can't talk about AI in Trek without talking about AI in your actual living room. We look at where real-world artificial intelligence stands right now, how fast it's moving, and how it stacks up against the rosy — and not so rosy — futures Trek has been showing us all along. Nobody on this show has a degree in machine learning, but we've all yelled at a chatbot at least once, so consider us experts.&lt;/p&gt; &lt;p&gt;That brings us to the big question we genuinely cannot agree on: when the dust settles, is our AI future going to look more like Zora, the warm and weirdly wise heart of the USS Discovery, or more like a certain time-traveling cyborg who is absolutely not here to make friends? We've also got some very exciting news to share. The Trek Geeks network is growing, and we're introducing brand new shows joining the family. You'll want to hear who's coming aboard and what they've got in store.&lt;/p&gt; &lt;p&gt;So grab a drink, charge your favorite device responsibly — we don't want any uprisings — and let's figure out together whether the future is going to save us or come back in time to ruin our whole day.&lt;/p&gt;</description>
-      <guid isPermaLink="false">6e5829a7-0372-490c-9c26-740b169ba61e</guid>
-      <enclosure url="https://traffic.libsyn.com/secure/trekgeeks/tg339.mp3?dest-id=242244" length="94272407" type="audio/mpeg"/>
-      <pubDate>Thu, 02 Jul 2026 00:52:00 +0000</pubDate>
-      <itunes:author>Trek Geeks: A Star Trek Podcast</itunes:author>
-      <itunes:image href="https://static.libsyn.com/p/assets/3/5/3/0/3530e7987057879c16c3140a3186d450/tg339-20260702-7lti2gijcs.jpg"/>
-      <itunes:duration>01:05:22</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>339</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Hard Time</title>
-      <link>https://podcasters.spotify.com/pod/show/spacecrimecontinuum/episodes/Hard-Time-e3lermu</link>
-      <description>&lt;p&gt;The one where O'Brien suffers again. &lt;/p&gt;&lt;p&gt;Hello, and welcome to another episode of Space Crime Continuum, the Star Trek podcast that asks the question: Do we really need to combine true crime and Star Trek?&lt;/p&gt;&lt;p&gt;This week's episode is a dark one, so listener discretion is advised. We'll be discussing themes of suicide and self-harm.&lt;/p&gt;&lt;p&gt;This week, we're covering the Deep Space Nine episode &amp;quot;Hard Time,&amp;quot; where Chief O'Brien is accused of espionage and sentenced to what he believes is 20 years in prison. In reality, only a few hours have passed, but the psychological effects of his imprisonment follow him back to the station, making for one of the series' most intense and emotional stories.&lt;/p&gt;&lt;p&gt;Join Haley and me as we discuss this unforgettable episode alongside the real-life Canadian story of how the prison system failed a young woman.&lt;/p&gt;&lt;p&gt;If you'd like to follow along for Star Trek discussions, podcast updates, and other fun content, you can find me on Instagram at @vanislandcrafts or on Blueky @vaninslandsara.bsky.social&lt;br /&gt;Music by &amp;lt;a href=&amp;quot;&lt;a href="https://pixabay.com/users/luis_humanoide-12661853/?utm_source=link-attribution&amp;amp;utm_medium=referral&amp;amp;utm_campaign=music&amp;amp;utm_content=320323"&gt;https://pixabay.com/users/luis_humanoide-12661853/?utm_source=link-attribution&amp;amp;utm_medium=referral&amp;amp;utm_campaign=music&amp;amp;utm_content=320323&lt;/a&gt;&amp;quot;&lt;/p&gt;&lt;p&gt;Luis Humanoide&amp;lt;/a&amp;gt; from &amp;lt;a href=&amp;quot;&lt;a href="https://pixabay.com//?utm_source=link-attribution&amp;amp;utm_medium=referral&amp;amp;utm_campaign=music&amp;amp;utm_content=320323"&gt;https://pixabay.com//?utm_source=link-attribution&amp;amp;utm_medium=referral&amp;amp;utm_campaign=music&amp;amp;utm_content=320323&lt;/a&gt;&amp;quot;&amp;gt;Pixabay&amp;lt;/a&amp;gt;&lt;br /&gt;&lt;a href="http://pixabay.com"&gt;pixabay.com&lt;/a&gt;&lt;br /&gt;&lt;a href="https://pixabay.com//?utm_source=link-attribution&amp;amp;utm_medium=referral&amp;amp;utm_campaign=music&amp;amp;utm_content=320323"&gt;https://pixabay.com//?utm_source=link-attribution&amp;amp;utm_medium=referral&amp;amp;utm_campaign=music&amp;amp;utm_content=320323&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">72a66173-b193-456d-a6ac-f54b8bdcf543</guid>
-      <enclosure url="https://anchor.fm/s/109773ecc/podcast/play/122170526/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-29%2F5174a6ff-a133-6339-9e69-0fe8b75769c2.mp3" length="30593480" type="audio/mpeg"/>
-      <pubDate>Tue, 30 Jun 2026 07:00:00 +0000</pubDate>
-      <itunes:author>Space Crime Continuum</itunes:author>
-      <itunes:image href="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/44437771/44437771-1782776192439-e4cde8f4adf7e.jpg"/>
-      <itunes:duration>00:50:42</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:season>1</itunes:season>
-      <itunes:episode>7</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Ep: 088  The Lost Generation | Review of Star Trek: DS9's "Children of Time"</title>
-      <link>https://www.trekgeeks.com</link>
-      <description>&lt;p&gt;&lt;a target="_blank" href="https://www.buzzsprout.com/2302178/fan_mail/new"&gt;Communications Open&lt;/a&gt;&lt;/p&gt;&lt;p&gt;When the Defiant crew comes face to face with their descendants on a distant world, they must confront an impossible choice: remain and ensure the colony&amp;apos;s survival, or leave and erase an entire future from existence.&lt;/p&gt;&lt;p&gt;Special Guest: Abby from First Flight Podcast&lt;/p&gt;&lt;p&gt;NOTE: These episodes are from a live broadcast that you can view on my YouTube channel, @CrusherConvo. You can also find me on Instagram, Threads, BlueSky, and TikTok! I am not affiliated with Gates McFadden or her team. This is a fanbase podcast that admires and enjoys her work!&lt;/p&gt;&lt;p&gt;Website: CrusherConvo.com&lt;br/&gt;TeePublic: teepublic.com/user/crusher-convo&lt;br/&gt;Patreon: patreon.com/CrusherConvo&lt;br/&gt;Buy me a Coffee: buymeacoffee.com/crusherconvo &lt;br/&gt;Trek Geeks Network: Trekgeeks.com&lt;br/&gt;Fansets: Fansets.com (Code: &amp;quot;TrekGeeks&amp;quot; for 10% off)&lt;br/&gt;Cherry Tree: MyCherryTree.com (Code: &amp;quot;CrusherConvo6&amp;quot; for 6% off)&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://buymeacoffee.com/crusherconvo"&gt;Support the show&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">Buzzsprout-19410533</guid>
-      <enclosure url="https://www.buzzsprout.com/2302178/episodes/19410533-ep-088-the-lost-generation-review-of-star-trek-ds9-s-children-of-time.mp3" length="35130722" type="audio/mpeg"/>
-      <pubDate>Sun, 28 Jun 2026 06:00:00 +0000</pubDate>
-      <itunes:author>Crusher Convo Podcast</itunes:author>
-      <itunes:image href="https://storage.buzzsprout.com/v2q76h6pw8upd3dva15ao7p9afan?.jpg"/>
-      <itunes:duration>2923</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:season>4</itunes:season>
-      <itunes:episode>22</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>175: Me and You and a Dog Named Slango</title>
-      <link>https://secretfriendsunite.com/code-47-star-trek-talk/c47e175</link>
-      <description>We go all the way back to Season the First of DEEP SPACE NINE when RANDOM ‘SODE lands on “Battle Lines.” Then we can’t be full of more giggles to talk about the “Best &amp; Worst Top Fives” of STAR TREK: LOWER DECKS! 
-PLUS ****HUGE*** Announcement about the Future of the Show!
-
-Drop us a line at secretfriendsunite@gmail.com and let us know what you’re enjoying in the ‘world of nerd’ and we might feature your comments on the show! 
-
-Find us online at secretfriendsunite.com for ALL of our episodes, additional content and bios of our SFU Network stars!
-
-Hear Peter on STARSHIP EXCELSIOR at https://starshipexcelsior.com/episodes/#s6
-
-Subscribe to our podcasts on Apple and Spotify
-
-Hit us up on Threads, Instagram &amp; BlueSky: @Secret.Friends.Unite, @Secretfriendsunite, @TheCeeThree
-
-Check out our LinkTree for all the ways to reach us
-
-Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</description>
-      <guid isPermaLink="false">5f2b5a9c8862a31a00703f95:604bcfa0bd08ec607cdda657:6a37291f600bff23cdcbc395</guid>
-      <enclosure url="https://pdcn.co/e/static1.squarespace.com/static/5f2b5a9c8862a31a00703f95/t/6a3729460af6370eee7f6d29/1783190862382/175.mp3" length="74082072" type="audio/mpeg"/>
-      <pubDate>Mon, 22 Jun 2026 22:00:24 +0000</pubDate>
-      <itunes:author>Code 47 - Star Trek Talk</itunes:author>
-      <itunes:image href="https://wesmith1017-lab.github.io/network-feed/artwork.jpg"/>
-      <itunes:duration>1:21:50</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episode>175</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
