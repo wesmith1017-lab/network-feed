@@ -12,7 +12,7 @@
       <link>https://www.trekgeeks.com</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:03:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:55:36 +0000</lastBuildDate>
     <itunes:author>Trek Geeks Podcast Network</itunes:author>
     <itunes:category text="TV &amp; Film"/>
     <itunes:image href="https://wesmith1017-lab.github.io/network-feed/artwork.jpg"/>
@@ -21,6 +21,21 @@
       <itunes:name>Trek Geeks Podcast Network</itunes:name>
       <itunes:email>podcast@trekgeeks.com</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Ep: 101 The Price of Paradise | Star Trek: SNW "Lift us where suffering cannot reach" Review</title>
+      <link>https://www.trekgeeks.com</link>
+      <description>&lt;p&gt;&lt;a href="https://www.buzzsprout.com/2302178/fan_mail/new" target="_blank"&gt;Communications Open&lt;/a&gt;&lt;/p&gt;&lt;p&gt;It’s the Season Finale of Crusher Convo, and we’ve got a doozy! Pike reunites with an old flame tasked with protecting a child destined to save their planet. But Pike soon discovers that this peaceful paradise comes at a steep price.&lt;br /&gt;&lt;br /&gt;Special Guest: Tim from Pop Culture Addicts&lt;/p&gt;&lt;p&gt;NOTE: These episodes are from a live broadcast that you can view on my YouTube channel, @CrusherConvo. You can also find me on Instagram, Threads, BlueSky, and TikTok! I am not affiliated with Gates McFadden or her team. This is a fan-based podcast that admires and enjoys her work!&lt;br /&gt;&lt;br /&gt;Website: CrusherConvo.com&lt;br /&gt;TeePublic: teepublic.com/user/crusher-convo&lt;br /&gt;Patreon: patreon.com/CrusherConvo&lt;br /&gt;Buy me a Coffee: buymeacoffee.com/crusherconvo &lt;br /&gt;Trek Geeks Network: Trekgeeks.com&lt;br /&gt;Fansets: Fansets.com (Code: &amp;quot;TrekGeeks&amp;quot; for 10% off)&lt;br /&gt;Cherry Tree: MyCherryTree.com (Code: &amp;quot;CrusherConvo5&amp;quot; for 5% off)&lt;/p&gt;&lt;p&gt;&lt;a href="https://buymeacoffee.com/crusherconvo" rel="payment"&gt;Support the show&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">Buzzsprout-20327307</guid>
+      <enclosure url="https://www.buzzsprout.com/2302178/episodes/20327307-ep-101-the-price-of-paradise-star-trek-snw-lift-us-where-suffering-cannot-reach-review.mp3" length="35566316" type="audio/mpeg"/>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+      <itunes:author>Crusher Convo Podcast</itunes:author>
+      <itunes:image href="https://storage.buzzsprout.com/ana1it7oz25hu0k2n4s57hsvuf92?.jpg"/>
+      <itunes:duration>2960</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:season>4</itunes:season>
+      <itunes:episode>48</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Ep: 100 The Weight of a Thousand Names | Review of Star Trek: DS9 "Duet"</title>
       <link>https://www.trekgeeks.com</link>
@@ -1630,21 +1645,6 @@ Get all your SECRET FRIENDS UNITE merch at our Redbubble store! Click here</desc
       <itunes:season>2</itunes:season>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>React &amp; Review: Strange New World's "Valles Marineris"</title>
-      <link>https://www.trekgeeks.com</link>
-      <description>&lt;p&gt;&lt;a target="_blank" href="https://www.buzzsprout.com/2302178/fan_mail/new"&gt;Communications Open&lt;/a&gt;&lt;/p&gt;&lt;p&gt;The wait is over! Strange New Worlds Season 4 has arrived! Here&amp;apos;s my review of the premiere, &amp;quot;Valles Marineris&amp;quot;&lt;/p&gt;&lt;p&gt;NOTE: These episodes are from a live broadcast that you can view on my YouTube channel, @CrusherConvo. You can also find me on Instagram, Threads, BlueSky, and TikTok! I am not affiliated with Gates McFadden or her team. This is a fan-base podcast that admires and enjoys her work!&lt;/p&gt;&lt;p&gt;Website: CrusherConvo.com&lt;br/&gt;TeePublic: teepublic.com/user/crusher-convo&lt;br/&gt;Patreon: patreon.com/CrusherConvo&lt;br/&gt;Buy me a Coffee: buymeacoffee.com/crusherconvo &lt;br/&gt;Trek Geeks Network: Trekgeeks.com&lt;br/&gt;Fansets: Fansets.com (Code: &amp;quot;TrekGeeks&amp;quot; for 10% off)&lt;br/&gt;Cherry Tree: MyCherryTree.com (Code: &amp;quot;CrusherConvo6&amp;quot; for 6% off)&lt;/p&gt;&lt;p&gt;&lt;a rel="payment" href="https://buymeacoffee.com/crusherconvo"&gt;Support the show&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">Buzzsprout-19589513</guid>
-      <enclosure url="https://www.buzzsprout.com/2302178/episodes/19589513-react-review-strange-new-world-s-valles-marineris.mp3" length="5376914" type="audio/mpeg"/>
-      <pubDate>Mon, 03 Aug 2026 06:00:00 +0000</pubDate>
-      <itunes:author>Crusher Convo Podcast</itunes:author>
-      <itunes:image href="https://storage.buzzsprout.com/m0bnk4n1ywsrbaxm36sboz9n29c1?.jpg"/>
-      <itunes:duration>445</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:season>4</itunes:season>
-      <itunes:episode>28</itunes:episode>
-      <itunes:episodeType>bonus</itunes:episodeType>
     </item>
   </channel>
 </rss>
